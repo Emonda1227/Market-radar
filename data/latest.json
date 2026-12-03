@@ -1,7 +1,7 @@
 {
- "id": "2026-12-03-2230",
- "ts": "2026-12-03T22:30+01:00",
- "edition": "Soir",
+ "id": "2026-12-04-0015",
+ "ts": "2026-12-04T00:15+01:00",
+ "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 22h30 (Genève)",
+   "asof": "Mise à jour auto 00h15 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 22h30 (Genève)",
+   "asof": "Mise à jour auto 00h15 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 22h30 (Genève)",
+   "asof": "Mise à jour auto 00h15 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 22h30 (Genève)",
+   "asof": "Mise à jour auto 00h15 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 22h30 (Genève)",
+   "asof": "Mise à jour auto 00h15 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -461,11 +461,11 @@
    },
    {
     "id": "brent",
-    "r": "o",
+    "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "90,1 $",
-    "d": "−2,75 %",
+    "value": "90,2 $",
+    "d": "−0,13 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -488,13 +488,13 @@
    "rows": [
     {
      "id": "gold",
-     "r": "o",
+     "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 764 $ / once",
+     "value": "≈ 3 757 $ / once",
      "sub": "contrat à terme",
-     "d": "+2,31 %",
-     "last": 3764
+     "d": "−0,38 %",
+     "last": 3757
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "o",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 53 916 $",
+     "value": "≈ 53 529 $",
      "sub": "",
-     "d": "−9,21 % (24 h)",
-     "last": 53916
+     "d": "−9,22 % (24 h)",
+     "last": 53529
     },
     {
      "id": "xrp",
-     "r": "g",
+     "r": "o",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,873 $",
+     "value": "≈ 0,860 $",
      "sub": "",
-     "d": "−6,84 % (24 h)",
-     "last": 0.872535
+     "d": "−7,36 % (24 h)",
+     "last": 0.859959
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,10 +531,10 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0839",
-     "sub": "1 franc = 1,0839 euro",
-     "d": "−0,18 %",
-     "last": 1.0839
+     "value": "1,0841",
+     "sub": "1 franc = 1,0841 euro",
+     "d": "−0,17 %",
+     "last": 1.0841
     },
     {
      "id": "chfusd",
@@ -551,10 +551,10 @@
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0821",
-     "sub": "1 euro = 1,0821 dollar",
-     "d": "−0,21 %",
-     "last": 1.0821
+     "value": "1,0820",
+     "sub": "1 euro = 1,0820 dollar",
+     "d": "−0,22 %",
+     "last": 1.082
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 22h30 (Genève)",
+    "asof": "Mise à jour auto 00h15 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 22h30 (Genève)",
+    "asof": "Mise à jour auto 00h15 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 22h30 (Genève)",
+    "asof": "Mise à jour auto 00h15 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1065,10 +1065,10 @@
       "yahoo": "NESN.SW",
       "last": 87.27,
       "cur": "CHF",
-      "d": -0.33,
+      "d": 0.87,
       "fromHigh": -0.96,
       "scope": "Alimentation · Vevey",
-      "w": -0.43,
+      "w": 0.14,
       "y": 11.14,
       "ytd": 14.17
      },
@@ -1081,10 +1081,10 @@
       "yahoo": "NOVN.SW",
       "last": 130.76,
       "cur": "CHF",
-      "d": -0.02,
+      "d": 2.7,
       "fromHigh": -3.68,
       "scope": "Pharma · Bâle · plus forte baisse du SMI",
-      "w": 1.97,
+      "w": 2.08,
       "y": 21.75,
       "ytd": 20.52
      },
@@ -1097,10 +1097,10 @@
       "yahoo": "RO.SW",
       "last": 421.0,
       "cur": "CHF",
-      "d": -0.09,
+      "d": 1.89,
       "fromHigh": -0.09,
       "scope": "Pharma et diagnostic · Bâle",
-      "w": 1.94,
+      "w": 2.43,
       "y": 29.94,
       "ytd": 26.35
      },
@@ -1113,26 +1113,26 @@
       "yahoo": "UBSG.SW",
       "last": 38.11,
       "cur": "CHF",
-      "d": -1.35,
+      "d": -2.01,
       "fromHigh": -15.31,
       "scope": "Banque et gestion de fortune · Zurich",
-      "w": 1.55,
+      "w": 3.56,
       "y": 23.53,
       "ytd": -0.16
      },
      {
       "id": "abbn",
-      "r": "g",
+      "r": "o",
       "flag": "🇨🇭",
       "name": "ABB",
       "ticker": "ABBN",
       "yahoo": "ABBN.SW",
       "last": 71.58,
       "cur": "CHF",
-      "d": 1.79,
+      "d": 3.41,
       "fromHigh": -19.17,
       "scope": "Électrification et automatisation · valeur vers 9h45",
-      "w": 9.72,
+      "w": 12.97,
       "y": 25.53,
       "ytd": 16.88
      }
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 22h30 (Genève)",
+    "asof": "Mise à jour auto 00h15 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1153,10 +1153,10 @@
       "yahoo": "ASML.AS",
       "last": 1263.8,
       "cur": "€",
-      "d": 4.65,
+      "d": 3.91,
       "fromHigh": -26.58,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": 8.18,
+      "w": 11.68,
       "y": 31.18,
       "ytd": 28.14
      },
@@ -1169,10 +1169,10 @@
       "yahoo": "SAP.DE",
       "last": 186.02,
       "cur": "€",
-      "d": -1.62,
+      "d": -1.98,
       "fromHigh": -13.78,
       "scope": "Logiciels de gestion d'entreprise",
-      "w": -4.18,
+      "w": -2.0,
       "y": -9.92,
       "ytd": -7.89
      },
@@ -1185,10 +1185,10 @@
       "yahoo": "MC.PA",
       "last": 398.8,
       "cur": "€",
-      "d": 0.85,
+      "d": 0.2,
       "fromHigh": -38.84,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": -0.56,
+      "w": 1.99,
       "y": -36.73,
       "ytd": -37.86
      }
@@ -1236,8 +1236,16 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 22h30 (Genève)",
+  "asof": "Mise à jour auto 00h15 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Kim Jong Un est rentré en Corée du Nord après sa visite en Chine",
+    "why": "Le dirigeant nord-coréen était pour la première fois en visite d’Etat en Chine. Son homologue chinois lui a affirmé son «soutien indéfectible»Le dirigeant nord-coréen Kim Jong Un e",
+    "url": "https://www.letemps.ch/monde/kim-jong-un-est-rentre-en-coree-du-nord-apres-sa-visite-en-chine",
+    "date": "Thu, 03 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1251,7 +1259,7 @@
     "r": "n",
     "t": "A Genève, Wajdi Mouawad et sa bande affrontent les démons de l’humanité dans un spectacle tord-boyaux",
     "why": "L’auteur admiré d’«Incendies» déploie «Le Serment d’Europe», tragédie fracassante et éprouvante portée par des acteurs formidables, Leora Rivlin et Juliette Binoche en tête, à la C",
-    "url": "https://www.letemps.ch/culture/scenes/a-geneve-wajdi-mouawad-et-sa-bande-affrontent-les-demons-de-l-humanite-dans-un-spectacle-tord-boyaux",
+    "url": "https://www.letemps.ch/culture/a-geneve-wajdi-mouawad-et-sa-bande-affrontent-les-demons-de-l-humanite-dans-un-spectacle-tord-boyaux",
     "date": "Thu, 03 Dec 2026"
    },
    {
@@ -1259,7 +1267,7 @@
     "r": "n",
     "t": "Juliette Binoche, témoin hallucinant de l’apocalypse à la Comédie de Genève: «Jouer, au fond, c’est une prière»",
     "why": "La comédienne impressionne, à la Comédie, en mère maudite, dans la dernière pièce de Wajdi Mouawad. Sur le rivage, elle dévoile son archipel, les lieux qui l’habitentLe cri d’un go",
-    "url": "https://www.letemps.ch/culture/scenes/juliette-binoche-temoin-hallucinant-de-l-apocalypse-a-la-comedie-de-geneve-jouer-au-fond-c-est-une-priere",
+    "url": "https://www.letemps.ch/culture/juliette-binoche-temoin-hallucinant-de-l-apocalypse-a-la-comedie-de-geneve-jouer-au-fond-c-est-une-priere",
     "date": "Thu, 03 Dec 2026"
    },
    {
@@ -1268,14 +1276,6 @@
     "t": "L’étau se resserre autour de Wikipédia en Russie",
     "why": "La justice russe menace de placer la fondation Wikimédia, maison mère de l’encyclopédie en ligne, sur sa liste des «organisations indésirables». Une nouvelle escalade qui exposerai",
     "url": "https://www.letemps.ch/monde/l-etau-se-resserre-autour-de-wikipedia-en-russie",
-    "date": "Thu, 03 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "A Lugano, l’OSCE est sous le feu croisé de Washington et de Moscou",
-    "why": "Au premier jour de la conférence annuelle de la principale organisation de sécurité, les Européens ont fait bloc derrière l’Ukraine et dénoncé l’escalade russe. A l’inverse, les Et",
-    "url": "https://www.letemps.ch/suisse/a-lugano-l-osce-est-sous-le-feu-croise-de-washington-et-de-moscou",
     "date": "Thu, 03 Dec 2026"
    },
    {
@@ -1323,40 +1323,40 @@
  },
  "news": [
   {
-   "t": "How major US stock indexes fared Thursday 12/3/2026",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
+   "t": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+   "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 03 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
-   "link": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss",
+   "t": "United Airlines (UAL) Outperforms Broader Market: What You Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-outperforms-broader-220001143.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 03 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-   "link": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499?.tsrc=rss",
+   "t": "Kinder Morgan (KMI) Stock Slides as Market Rises: Facts to Know Before You Trade",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/kinder-morgan-kmi-stock-slides-215002027.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 03 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss",
+   "t": "SLB (SLB) Stock Slides as Market Rises: Facts to Know Before You Trade",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/slb-slb-stock-slides-market-215002994.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 03 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Why Netskope Stock Is Rocketing Higher Today",
-   "link": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/?.tsrc=rss",
+   "t": "GE Vernova (GEV) Rises Higher Than Market: Key Facts",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-gev-rises-higher-215002572.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 03 Dec 2026",
    "r": "n",
