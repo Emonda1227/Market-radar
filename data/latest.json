@@ -1,6 +1,6 @@
 {
- "id": "2026-12-04-2226",
- "ts": "2026-12-04T22:26+01:00",
+ "id": "2026-12-04-2328",
+ "ts": "2026-12-04T23:28+01:00",
  "edition": "Soir",
  "overall": "r",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 22h26 (Genève)",
+   "asof": "Mise à jour auto 23h28 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 22h26 (Genève)",
+   "asof": "Mise à jour auto 23h28 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 22h26 (Genève)",
+   "asof": "Mise à jour auto 23h28 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 22h26 (Genève)",
+   "asof": "Mise à jour auto 23h28 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 22h26 (Genève)",
+   "asof": "Mise à jour auto 23h28 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -421,8 +421,8 @@
     "r": "o",
     "flag": "🇺🇸",
     "name": "VIX",
-    "last": 21.83,
-    "d": 18.26,
+    "last": 21.67,
+    "d": 17.39,
     "open": "15:30",
     "close": "22:00",
     "scope": "Nervosité attendue sur le S&P 500 (30 jours) · valeur du 18/11"
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "91,5 $",
-    "d": "−1,55 %",
+    "value": "91,4 $",
+    "d": "−1,61 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -491,10 +491,10 @@
      "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 808 $ / once",
+     "value": "≈ 3 820 $ / once",
      "sub": "contrat à terme",
-     "d": "+0,99 %",
-     "last": 3808
+     "d": "+1,30 %",
+     "last": 3820
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "r",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 48 326 $",
+     "value": "≈ 48 025 $",
      "sub": "",
-     "d": "−10,87 % (24 h)",
-     "last": 48326
+     "d": "−10,91 % (24 h)",
+     "last": 48025
     },
     {
      "id": "xrp",
      "r": "o",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,773 $",
+     "value": "≈ 0,767 $",
      "sub": "",
-     "d": "−11,68 % (24 h)",
-     "last": 0.773243
+     "d": "−11,92 % (24 h)",
+     "last": 0.766909
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0828",
-     "sub": "1 franc = 1,0828 euro",
-     "d": "−0,18 %",
-     "last": 1.0828
+     "value": "1,0829",
+     "sub": "1 franc = 1,0829 euro",
+     "d": "−0,17 %",
+     "last": 1.0829
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1731",
-     "sub": "1 franc = 1,1731 dollar",
-     "d": "−0,14 %",
-     "last": 1.1731
+     "value": "1,1734",
+     "sub": "1 franc = 1,1734 dollar",
+     "d": "−0,12 %",
+     "last": 1.1734
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0832",
-     "sub": "1 euro = 1,0832 dollar",
-     "d": "+0,10 %",
-     "last": 1.0832
+     "value": "1,0830",
+     "sub": "1 euro = 1,0830 dollar",
+     "d": "+0,08 %",
+     "last": 1.083
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 22h26 (Genève)",
+    "asof": "Mise à jour auto 23h28 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 22h26 (Genève)",
+    "asof": "Mise à jour auto 23h28 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 22h26 (Genève)",
+    "asof": "Mise à jour auto 23h28 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 22h26 (Genève)",
+    "asof": "Mise à jour auto 23h28 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,7 +1236,7 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 22h26 (Genève)",
+  "asof": "Mise à jour auto 23h28 (Genève)",
   "items": [
    {
     "src": "Le Temps",
@@ -1289,17 +1289,17 @@
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Kazakh billionaire charged with $4bn fraud by SEC",
-    "why": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-    "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+    "t": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+    "why": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+    "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
     "date": "Fri, 04 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-    "why": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-    "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+    "t": "Kazakh billionaire charged with $4bn fraud by SEC",
+    "why": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+    "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
     "date": "Fri, 04 Dec 2026"
    },
    {
@@ -1323,31 +1323,31 @@
  },
  "news": [
   {
-   "t": "10 Popular Cloud Computing Stocks to Buy Heading into 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/10-popular-cloud-computing-stocks-211031378.html?.tsrc=rss",
+   "t": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
+   "link": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 04 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "5 Most Popular Cloud Computing Stocks Among Hedge Funds Heading into 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-popular-cloud-computing-210743922.html?.tsrc=rss",
+   "t": "S&P 500 Is Little Changed This Week; Technology Shares Drop",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-little-changed-week-215846184.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 04 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "The Santa Claus Rally Is Real, Sort of. Here's What the Pattern Actually Tells You.",
-   "link": "https://www.fool.com/investing/2026/12/04/the-santa-claus-rally-is-real-sort-of-here-s-what-the-pattern-actually-tells-you/?.tsrc=rss",
+   "t": "Update: AI Stock Sell-Off Drives Worst Nasdaq Composite Day in 2 Weeks",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-sell-off-drives-214024795.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 04 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
+   "t": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
    "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 04 Dec 2026",
@@ -1355,8 +1355,8 @@
    "why": ""
   },
   {
-   "t": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
-   "link": "https://www.fool.com/investing/2026/12/04/up-29-5-here-s-what-it-would-take-for-schd-to-crush-the-s-and-p-500-again-in-2027/?.tsrc=rss",
+   "t": "US Equity Indexes Edge Up Following Huang's Testimony, Mixed Macroeconomic Data This Week",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-edge-following-212302906.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 04 Dec 2026",
    "r": "n",
