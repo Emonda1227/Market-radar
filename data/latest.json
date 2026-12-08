@@ -1,7 +1,7 @@
 {
- "id": "2026-12-08-1337",
- "ts": "2026-12-08T13:37+01:00",
- "edition": "Midi",
+ "id": "2026-12-08-1521",
+ "ts": "2026-12-08T15:21+01:00",
+ "edition": "Après-midi",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 13h37 (Genève)",
+   "asof": "Mise à jour auto 15h21 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -43,8 +43,8 @@
      "r": "g",
      "flag": "🇪🇺",
      "name": "Euro Stoxx 50",
-     "last": 6219.13,
-     "d": 0.5,
+     "last": 6200.12,
+     "d": 0.19,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -56,8 +56,8 @@
      "r": "g",
      "flag": "🇪🇺",
      "name": "STOXX Europe 600",
-     "last": 656.51,
-     "d": 0.23,
+     "last": 655.07,
+     "d": 0.01,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -82,8 +82,8 @@
      "r": "g",
      "flag": "🇨🇭",
      "name": "SMI",
-     "last": 15145.15,
-     "d": 0.01,
+     "last": 15136.92,
+     "d": -0.05,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -95,8 +95,8 @@
      "r": "g",
      "flag": "🇩🇪",
      "name": "DAX",
-     "last": 25837.5,
-     "d": 0.15,
+     "last": 25763.89,
+     "d": -0.14,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -108,8 +108,8 @@
      "r": "g",
      "flag": "🇫🇷",
      "name": "CAC 40",
-     "last": 8361.16,
-     "d": 0.17,
+     "last": 8343.72,
+     "d": -0.04,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -121,8 +121,8 @@
      "r": "g",
      "flag": "🇬🇧",
      "name": "FTSE 100",
-     "last": 10969.76,
-     "d": -0.07,
+     "last": 10957.1,
+     "d": -0.18,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -134,8 +134,8 @@
      "r": "g",
      "flag": "🇮🇹",
      "name": "FTSE MIB",
-     "last": 50161.14,
-     "d": 0.8,
+     "last": 49950.3,
+     "d": 0.38,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -147,8 +147,8 @@
      "r": "g",
      "flag": "🇪🇸",
      "name": "IBEX 35",
-     "last": 19575.6,
-     "d": 0.4,
+     "last": 19519.2,
+     "d": 0.11,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 13h37 (Genève)",
+   "asof": "Mise à jour auto 15h21 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 13h37 (Genève)",
+   "asof": "Mise à jour auto 15h21 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 84406.94,
-     "d": 0.73,
+     "last": 84539.02,
+     "d": 0.89,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 13h37 (Genève)",
+   "asof": "Mise à jour auto 15h21 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 13h37 (Genève)",
+   "asof": "Mise à jour auto 15h21 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -421,8 +421,8 @@
     "r": "o",
     "flag": "🇺🇸",
     "name": "VIX",
-    "last": 22.09,
-    "d": -5.03,
+    "last": 22.61,
+    "d": -2.79,
     "open": "15:30",
     "close": "22:00",
     "scope": "Nervosité attendue sur le S&P 500 (30 jours) · valeur du 18/11"
@@ -437,8 +437,8 @@
     "r": "g",
     "flag": "🇺🇸",
     "name": "Treasury US 10 ans",
-    "value": "5,00 %",
-    "d": "−2 pb",
+    "value": "4,99 %",
+    "d": "−1 pb",
     "scope": "Taux d'emprunt de l'État américain"
    },
    {
@@ -465,7 +465,7 @@
     "flag": "🛢️",
     "name": "Brent",
     "value": "90,4 $",
-    "d": "+0,53 %",
+    "d": "+0,55 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -493,7 +493,7 @@
      "name": "Or",
      "value": "≈ 3 798 $ / once",
      "sub": "contrat à terme",
-     "d": "+0,34 %",
+     "d": "+0,35 %",
      "last": 3798
     }
    ],
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 47 754 $",
+     "value": "≈ 47 554 $",
      "sub": "",
-     "d": "+1,31 % (24 h)",
-     "last": 47754
+     "d": "+2,17 % (24 h)",
+     "last": 47554
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,802 $",
+     "value": "≈ 0,800 $",
      "sub": "",
-     "d": "+0,68 % (24 h)",
-     "last": 0.801765
+     "d": "+2,36 % (24 h)",
+     "last": 0.800204
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0775",
-     "sub": "1 franc = 1,0775 euro",
-     "d": "−0,13 %",
-     "last": 1.0775
+     "value": "1,0769",
+     "sub": "1 franc = 1,0769 euro",
+     "d": "−0,19 %",
+     "last": 1.0769
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1684",
-     "sub": "1 franc = 1,1684 dollar",
-     "d": "−0,49 %",
-     "last": 1.1684
+     "value": "1,1701",
+     "sub": "1 franc = 1,1701 dollar",
+     "d": "−0,34 %",
+     "last": 1.1701
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0841",
-     "sub": "1 euro = 1,0841 dollar",
-     "d": "−0,28 %",
-     "last": 1.0841
+     "value": "1,0862",
+     "sub": "1 euro = 1,0862 dollar",
+     "d": "−0,08 %",
+     "last": 1.0862
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 13h37 (Genève)",
+    "asof": "Mise à jour auto 15h21 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 13h37 (Genève)",
+    "asof": "Mise à jour auto 15h21 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 13h37 (Genève)",
+    "asof": "Mise à jour auto 15h21 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1063,14 +1063,14 @@
       "name": "Nestlé",
       "ticker": "NESN",
       "yahoo": "NESN.SW",
-      "last": 87.67,
+      "last": 87.7,
       "cur": "CHF",
-      "d": -0.49,
-      "fromHigh": -0.76,
+      "d": -0.45,
+      "fromHigh": -0.72,
       "scope": "Alimentation · Vevey",
-      "w": 1.33,
-      "y": 11.92,
-      "ytd": 14.69
+      "w": 1.36,
+      "y": 11.96,
+      "ytd": 14.73
      },
      {
       "id": "novn",
@@ -1079,14 +1079,14 @@
       "name": "Novartis",
       "ticker": "NOVN",
       "yahoo": "NOVN.SW",
-      "last": 133.12,
+      "last": 133.26,
       "cur": "CHF",
-      "d": -0.31,
-      "fromHigh": -1.94,
+      "d": -0.21,
+      "fromHigh": -1.84,
       "scope": "Pharma · Bâle · plus forte baisse du SMI",
-      "w": 4.56,
-      "y": 24.83,
-      "ytd": 22.69
+      "w": 4.67,
+      "y": 24.96,
+      "ytd": 22.82
      },
      {
       "id": "rog",
@@ -1095,14 +1095,14 @@
       "name": "Roche",
       "ticker": "ROG",
       "yahoo": "RO.SW",
-      "last": 419.2,
+      "last": 419.4,
       "cur": "CHF",
-      "d": -0.24,
-      "fromHigh": -0.52,
+      "d": -0.19,
+      "fromHigh": -0.47,
       "scope": "Pharma et diagnostic · Bâle",
-      "w": 1.45,
-      "y": 27.96,
-      "ytd": 25.81
+      "w": 1.5,
+      "y": 28.02,
+      "ytd": 25.87
      },
      {
       "id": "ubsg",
@@ -1111,14 +1111,14 @@
       "name": "UBS",
       "ticker": "UBSG",
       "yahoo": "UBSG.SW",
-      "last": 37.84,
+      "last": 37.8,
       "cur": "CHF",
-      "d": 0.67,
-      "fromHigh": -15.91,
+      "d": 0.56,
+      "fromHigh": -16.0,
       "scope": "Banque et gestion de fortune · Zurich",
-      "w": -2.7,
-      "y": 14.18,
-      "ytd": -0.86
+      "w": -2.8,
+      "y": 14.06,
+      "ytd": -0.97
      },
      {
       "id": "abbn",
@@ -1127,21 +1127,21 @@
       "name": "ABB",
       "ticker": "ABBN",
       "yahoo": "ABBN.SW",
-      "last": 70.02,
+      "last": 69.62,
       "cur": "CHF",
-      "d": 0.89,
-      "fromHigh": -20.93,
+      "d": 0.32,
+      "fromHigh": -21.39,
       "scope": "Électrification et automatisation · valeur vers 9h45",
-      "w": 1.16,
-      "y": 18.12,
-      "ytd": 14.34
+      "w": 0.58,
+      "y": 17.44,
+      "ytd": 13.68
      }
     ]
    },
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 13h37 (Genève)",
+    "asof": "Mise à jour auto 15h21 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1151,14 +1151,14 @@
       "name": "ASML",
       "ticker": "ASML",
       "yahoo": "ASML.AS",
-      "last": 1245.0,
+      "last": 1236.4,
       "cur": "€",
-      "d": 1.83,
-      "fromHigh": -27.68,
+      "d": 1.13,
+      "fromHigh": -28.17,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": 2.37,
-      "y": 29.26,
-      "ytd": 26.23
+      "w": 1.66,
+      "y": 28.36,
+      "ytd": 25.36
      },
      {
       "id": "sap",
@@ -1167,14 +1167,14 @@
       "name": "SAP",
       "ticker": "SAP",
       "yahoo": "SAP.DE",
-      "last": 190.08,
+      "last": 189.8,
       "cur": "€",
-      "d": 0.45,
-      "fromHigh": -11.9,
+      "d": 0.31,
+      "fromHigh": -12.03,
       "scope": "Logiciels de gestion d'entreprise",
-      "w": 0.16,
-      "y": -9.53,
-      "ytd": -5.88
+      "w": 0.01,
+      "y": -9.66,
+      "ytd": -6.02
      },
      {
       "id": "mc",
@@ -1183,14 +1183,14 @@
       "name": "LVMH",
       "ticker": "MC",
       "yahoo": "MC.PA",
-      "last": 395.4,
+      "last": 397.15,
       "cur": "€",
-      "d": -0.9,
-      "fromHigh": -39.37,
+      "d": -0.46,
+      "fromHigh": -39.1,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": -0.65,
-      "y": -36.76,
-      "ytd": -38.39
+      "w": -0.21,
+      "y": -36.48,
+      "ytd": -38.12
      }
     ]
    }
@@ -1236,8 +1236,40 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 13h37 (Genève)",
+  "asof": "Mise à jour auto 15h21 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Symbole de la lutte genevoise contre le nucléaire, le site français de Creys-Malville accueillera deux nouveaux réacteurs",
+    "why": "Emmanuel Macron a annoncé ce mardi la construction de huit nouveaux réacteurs de type EPR2, qui seront répartis par paires sur quatre sites en France. Dont celui de Creys-Malville,",
+    "url": "https://www.letemps.ch/suisse/geneve/symbole-de-la-lutte-genevoise-contre-le-nucleaire-le-site-francais-de-creys-malville-accueillera-deux-nouveaux-reacteurs",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Le secteur de la tech efface ses gains boursiers de l’année: le Nasdaq plonge et le SMI grimpe",
+    "why": "Face aux doutes sur la rentabilisation des dépenses engagées par les géants de la tech dans l’intelligence artificielle, les investisseurs se replient vers des valeurs défensives. ",
+    "url": "https://www.letemps.ch/economie/finance/le-secteur-de-la-tech-efface-ses-gains-boursiers-de-l-annee-le-nasdaq-plonge-et-le-smi-grimpe",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "A Genève, Mauro Poggia ne peut pas cumuler sa rente d'ex-ministre avec son salaire de conseiller aux Etats",
+    "why": "La justice genevoise réclame 50 000 francs à l&#39;élu MCG, estimant que ses revenus parlementaires et mandats administratifs dépassent le plafond légal. Il conteste cette décision",
+    "url": "https://www.letemps.ch/suisse/geneve/a-geneve-mauro-poggia-ne-peut-pas-cumuler-sa-rente-d-ex-ministre-avec-son-salaire-de-conseiller-aux-etats",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Recours au 49.3: pourquoi le gouvernement français est si alarmiste sur l’impasse budgétaire",
+    "why": "Avec une récession avérée et des taux qui s’envolent, la France entre dans un cercle vicieux où la facture de la dette limite sa capacité à investir. L’élection présidentielle du p",
+    "url": "https://www.letemps.ch/monde/france/recours-au-49-3-pourquoi-le-gouvernement-francais-est-si-alarmiste-sur-l-impasse-bugetaire",
+    "date": "Tue, 08 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1247,43 +1279,27 @@
     "date": "Tue, 08 Dec 2026"
    },
    {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Véronique Wavre, élue écologiste romande à Zurich: «Le Röstigraben n’existe pas»",
-    "why": "L’écologiste est entrée au conseil municipal de Zurich en septembre 2026. Une femme qui partage sa vie entre littérature fantastique et politique locale, et voit la Suisse comme un",
-    "url": "https://www.letemps.ch/suisse/veronique-wavre-elue-ecologiste-romande-a-zurich-le-rostigraben-n-existe-pas",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "En Allemagne, le candidat de l’extrême droite Ulrich Siegmund élu à la tête de la Saxe-Anhalt",
-    "why": "Le candidat de l’AfD a remporté le scrutin au second tour mardi. C’est une première historique depuis 1945 en Allemagne, où l’extrême droite n’avait jamais dirigé de régionLe candi",
-    "url": "https://www.letemps.ch/monde/europe/en-saxe-anhalt-pas-de-majorite-au-premier-tour-pour-le-candidat-de-l-afd",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "«Je suis fier de la manière dont nous avons traversé cette période de volatilité extraordinaire»: Trafigura bat son record et publie un bénéfice de 8,3 milliards de dollars en 2026",
-    "why": "Les affaires du poids lourd genevois du négoce de matières premières ont été dopées par la guerre contre l’Iran et la situation au Venezuela. C’est une nouvelle d’autant plus bonne",
-    "url": "https://www.letemps.ch/economie/je-suis-fier-de-la-maniere-dont-nous-avons-traverse-cette-periode-de-volatilite-extraordinaire-trafigura-bat-son-record-et-publie-un-benefice-de-8-3-milliards-de-dollars-en-2026",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "La guerre américaine en Iran, neuf mois d'enlisement sans issue stratégique avant l'arrivée des démocrates au pouvoir",
-    "why": "Après bientôt dix mois en Iran, l’enlisement des troupes américaines au Moyen-Orient ne fait plus aucun doute. En grande partie responsable de la défaite républicaine lors des élec",
-    "url": "https://www.letemps.ch/monde/moyenorient/la-guerre-americaine-en-iran-neuf-mois-d-enlisement-sans-issue-strategique-avant-l-arrivee-des-democrates-au-pouvoir",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
     "src": "Financial Times",
     "r": "n",
     "t": "US tech stocks set to rise after Nvidia sparks sell-off",
     "why": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Financial Times",
+    "r": "n",
+    "t": "Oracle bonds are too big to flail",
+    "why": "Investors price this angel as fallen",
+    "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Financial Times",
+    "r": "n",
+    "t": "AI is telling us the truth about cryptography",
+    "why": "The technology will show us vulnerabilities but also what is secure and how to build defences",
+    "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
     "date": "Tue, 08 Dec 2026"
    },
    {
@@ -1301,38 +1317,38 @@
     "why": "Years for no fears",
     "url": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
     "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "Gold, the anti-robot trade?",
-    "why": "Plus, the demise of the Musk merger and the Jensen bounce",
-    "url": "https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "M&S to boost non-executive pay to help directors buy more shares",
-    "why": "Retailer’s move comes amid broader debate about boardroom remuneration",
-    "url": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
-    "date": "Tue, 08 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
   {
-   "t": "The S&P 500's Returns Are on Track to Be Lower for a 3rd Consecutive Year. Will That Pattern Continue in 2027?",
-   "link": "https://www.fool.com/investing/2026/12/08/the-s-and-p-500-s-returns-are-on-track-to-be-lower-for-a-3rd-consecutive-year-will-that-pattern-continue-in-2027/?.tsrc=rss",
+   "t": "InspereX Survey: Advisors Look Past Elections, Volatilty; See Market Gains in 2027",
+   "link": "https://finance.yahoo.com/markets/options/articles/insperex-survey-advisors-look-past-140500307.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Tue, 08 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
+   "t": "Should S&P 500 Owners Sell Before Wednesday's Fed Hike?",
+   "link": "https://www.trefis.com/stock/spy/articles/632093/should-s-p-500-owners-sell-before-wednesday-s-fed-hike/2026-12-08?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Tue, 08 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "US Stock Market Today: S&P 500 Futures Edge Higher On Cautious Fed Hike Watch",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131046060.html?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Tue, 08 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "Insperity Stock Rises 48% in Six Months: Here's What You Should Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/insperity-stock-rises-48-six-130100976.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Tue, 08 Dec 2026",
    "r": "n",
@@ -1341,22 +1357,6 @@
   {
    "t": "Tech Strength Supports European Bourses Midday",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-strength-supports-european-bourses-113850613.html?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Tue, 08 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
-   "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-is-doing-something-witnessed-only-2-times-in-155-years-and-history-is-very-clear-about-what-may-happen-in-2027/?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Tue, 08 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "Billionaire Investor Bill Ackman Just Called Dove on Fed Chair Kevin Warsh. Here's What This Could Mean for the S&P 500 as This Year Comes to a Close.",
-   "link": "https://www.fool.com/investing/2026/12/08/billionaire-investor-bill-ackman-just-called-dove-on-fed-chair-kevin-warsh-here-s-what-this-could-mean-for-the-s-and-p-500-as-this-year-comes-to-a-close/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Tue, 08 Dec 2026",
    "r": "n",
