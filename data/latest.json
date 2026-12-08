@@ -1,6 +1,6 @@
 {
- "id": "2026-12-08-0702",
- "ts": "2026-12-08T07:02+01:00",
+ "id": "2026-12-08-0818",
+ "ts": "2026-12-08T08:18+01:00",
  "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 07h02 (Genève)",
+   "asof": "Mise à jour auto 08h18 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 07h02 (Genève)",
+   "asof": "Mise à jour auto 08h18 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 07h02 (Genève)",
+   "asof": "Mise à jour auto 08h18 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -241,8 +241,8 @@
      "r": "g",
      "flag": "🇯🇵",
      "name": "Nikkei 225",
-     "last": 59917.98,
-     "d": 0.49,
+     "last": 60012.33,
+     "d": 0.65,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -254,8 +254,8 @@
      "r": "g",
      "flag": "🇰🇷",
      "name": "Kospi",
-     "last": 5305.31,
-     "d": 1.56,
+     "last": 5328.41,
+     "d": 2.0,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -267,8 +267,8 @@
      "r": "g",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 22558.67,
-     "d": 1.28,
+     "last": 22588.83,
+     "d": 1.42,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3632.93,
-     "d": 0.39,
+     "last": 3639.59,
+     "d": 0.58,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 85106.26,
-     "d": 0.74,
+     "last": 84862.64,
+     "d": 0.46,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 07h02 (Genève)",
+   "asof": "Mise à jour auto 08h18 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 07h02 (Genève)",
+   "asof": "Mise à jour auto 08h18 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "89,8 $",
-    "d": "−0,13 %",
+    "value": "89,4 $",
+    "d": "−0,56 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -493,7 +493,7 @@
      "name": "Or",
      "value": "≈ 3 810 $ / once",
      "sub": "contrat à terme",
-     "d": "+0,65 %",
+     "d": "+0,68 %",
      "last": 3810
     }
    ],
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 47 536 $",
+     "value": "≈ 47 421 $",
      "sub": "",
-     "d": "−0,54 % (24 h)",
-     "last": 47536
+     "d": "−1,40 % (24 h)",
+     "last": 47421
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,795 $",
+     "value": "≈ 0,792 $",
      "sub": "",
-     "d": "+1,62 % (24 h)",
-     "last": 0.795285
+     "d": "−0,53 % (24 h)",
+     "last": 0.7918
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -541,20 +541,20 @@
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1714",
-     "sub": "1 franc = 1,1714 dollar",
-     "d": "−0,23 %",
-     "last": 1.1714
+     "value": "1,1723",
+     "sub": "1 franc = 1,1723 dollar",
+     "d": "−0,15 %",
+     "last": 1.1723
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0867",
-     "sub": "1 euro = 1,0867 dollar",
-     "d": "−0,04 %",
-     "last": 1.0867
+     "value": "1,0877",
+     "sub": "1 euro = 1,0877 dollar",
+     "d": "+0,06 %",
+     "last": 1.0877
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 07h02 (Genève)",
+    "asof": "Mise à jour auto 08h18 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 07h02 (Genève)",
+    "asof": "Mise à jour auto 08h18 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 07h02 (Genève)",
+    "asof": "Mise à jour auto 08h18 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 07h02 (Genève)",
+    "asof": "Mise à jour auto 08h18 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,8 +1236,32 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 07h02 (Genève)",
+  "asof": "Mise à jour auto 08h18 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Eli Lilly détrône Novartis et Roche au classement des laboratoires les plus innovants de l'IMD",
+    "why": "Le spécialiste américain de l&#39;obésité grimpe de quatre rangs dans le classement 2026 de l&#39;IMD lausannois. Les deux bâlois restent dans le top-cinq mondial malgré les pressi",
+    "url": "https://www.letemps.ch/economie/pharmas-medtech/eli-lilly-detrone-novartis-et-roche-au-classement-des-laboratoires-les-plus-innovants-de-l-imd",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Et si nous pouvions «désélire» nos élus?",
+    "why": "Etre élu est un privilège accordé par la population. En Suisse, le peuple ne peut pas retirer à un parlementaire la confiance qu’il lui a accordée en cours de législature. De l’ost",
+    "url": "https://www.letemps.ch/opinions/et-si-nous-pouvions-deselire-nos-elus",
+    "date": "Tue, 08 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Faire des nouilles, c'est aussi ça «l’esprit kung-fu»",
+    "why": "HEIDI.NEWS. Un soir, un responsable de l&#39;Office du tourisme chinois s&#39;invite au stage «Guerrier Shaolin» organisé par l&#39;influenceur suisse Sacha Wenk, au pied des Alpes",
+    "url": "https://www.letemps.ch/heidi/faire-des-nouilles-c-est-aussi-ca-l-esprit-kung-fu",
+    "date": "Tue, 08 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1252,30 +1276,6 @@
     "t": "Quand Audemars Piguet se construit une «maison» à Genève, c’est pour mieux voir la vallée de Joux",
     "why": "La 28e AP House a été inaugurée sur les bords du Rhône fin novembre. La suite royale occupe plus de 2000 m² au sommet d’un bâtiment du quartier des banques. Ilaria Resta, directric",
     "url": "https://www.letemps.ch/economie/horlogerie-joaillerie/quand-audemars-piguet-se-construit-une-maison-a-geneve-c-est-pour-mieux-voir-la-vallee-de-joux",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Une forte explosion nocturne a secoué une ville du sud-ouest de l'Afghanistan",
-    "why": "Des habitants font état d&#39;une très forte explosion, dans la nuit de lundi à mardi, à Zarandj, située dans une zone proche des frontières iranienne et pakistanaise. Pour l&#39;h",
-    "url": "https://www.letemps.ch/monde/moyenorient/une-forte-explosion-nocturne-a-secoue-une-ville-du-sud-ouest-de-l-afghanistan",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "La bourse asiatique se réveille ce mardi «avec une nouvelle gueule de bois importée de Wall Street»",
-    "why": "Les bourses en Asie restent prudentes à l’ouverture ce mardi, après une clôture dans le rouge des marchés américains, plombés par l’abandon de la fusion entre SpaceX et Tesla, ains",
-    "url": "https://www.letemps.ch/economie/finance/la-bourse-asiatique-se-reveille-mardi-avec-une-nouvelle-gueule-de-bois-importee-de-wall-street",
-    "date": "Tue, 08 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Un «paradis pour les yeux» qui saisit «deux millions d’étoiles»: la NASA dévoile les premiers clichés de son télescope Roman",
-    "why": "REVUE DE PRESSE. Scientifiques et journalistes tombent en pâmoison devant les images de Nancy Grace Roman. Des clichés à un milliard de pixels qui serviront à élaborer un atlas XXL",
-    "url": "https://www.letemps.ch/sciences/paradis-pour-les-yeux-et-images-epoustouflantes-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman",
     "date": "Tue, 08 Dec 2026"
    },
    {
