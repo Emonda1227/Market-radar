@@ -1,7 +1,7 @@
 {
- "id": "2026-12-14-2303",
- "ts": "2026-12-14T23:03+01:00",
- "edition": "Soir",
+ "id": "2026-12-15-0738",
+ "ts": "2026-12-15T07:38+01:00",
+ "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 23h03 (Genève)",
+   "asof": "Mise à jour auto 07h38 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 23h03 (Genève)",
+   "asof": "Mise à jour auto 07h38 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 23h03 (Genève)",
+   "asof": "Mise à jour auto 07h38 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -241,8 +241,8 @@
      "r": "g",
      "flag": "🇯🇵",
      "name": "Nikkei 225",
-     "last": 58683.56,
-     "d": 1.94,
+     "last": 58232.32,
+     "d": -0.77,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -251,11 +251,11 @@
     },
     {
      "id": "kospi",
-     "r": "g",
+     "r": "r",
      "flag": "🇰🇷",
      "name": "Kospi",
-     "last": 5131.24,
-     "d": 1.32,
+     "last": 4994.17,
+     "d": -2.67,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -267,8 +267,8 @@
      "r": "g",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 22332.37,
-     "d": 0.47,
+     "last": 22116.06,
+     "d": -0.5,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3632.59,
-     "d": 0.1,
+     "last": 3633.92,
+     "d": 0.13,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 84350.42,
-     "d": -0.3,
+     "last": 84371.8,
+     "d": -0.27,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 23h03 (Genève)",
+   "asof": "Mise à jour auto 07h38 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 23h03 (Genève)",
+   "asof": "Mise à jour auto 07h38 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "84,6 $",
-    "d": "−0,20 %",
+    "value": "84,9 $",
+    "d": "+0,15 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -488,13 +488,13 @@
    "rows": [
     {
      "id": "gold",
-     "r": "o",
+     "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 686 $ / once",
+     "value": "≈ 3 717 $ / once",
      "sub": "contrat à terme",
-     "d": "−1,55 %",
-     "last": 3686
+     "d": "+0,74 %",
+     "last": 3717
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -503,23 +503,23 @@
    "rows": [
     {
      "id": "btc",
-     "r": "g",
+     "r": "o",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 46 375 $",
+     "value": "≈ 44 090 $",
      "sub": "",
-     "d": "−3,12 % (24 h)",
-     "last": 46375
+     "d": "−7,19 % (24 h)",
+     "last": 44090
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,760 $",
+     "value": "≈ 0,738 $",
      "sub": "",
-     "d": "−3,66 % (24 h)",
-     "last": 0.759804
+     "d": "−6,23 % (24 h)",
+     "last": 0.737926
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0731",
-     "sub": "1 franc = 1,0731 euro",
-     "d": "−0,09 %",
-     "last": 1.0731
+     "value": "1,0725",
+     "sub": "1 franc = 1,0725 euro",
+     "d": "−0,05 %",
+     "last": 1.0725
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1541",
-     "sub": "1 franc = 1,1541 dollar",
-     "d": "−0,40 %",
-     "last": 1.1541
+     "value": "1,1515",
+     "sub": "1 franc = 1,1515 dollar",
+     "d": "−0,22 %",
+     "last": 1.1515
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0740",
-     "sub": "1 euro = 1,0740 dollar",
-     "d": "−0,47 %",
-     "last": 1.074
+     "value": "1,0734",
+     "sub": "1 euro = 1,0734 dollar",
+     "d": "−0,12 %",
+     "last": 1.0734
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 23h03 (Genève)",
+    "asof": "Mise à jour auto 07h38 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 23h03 (Genève)",
+    "asof": "Mise à jour auto 07h38 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 23h03 (Genève)",
+    "asof": "Mise à jour auto 07h38 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1081,10 +1081,10 @@
       "yahoo": "NOVN.SW",
       "last": 129.5,
       "cur": "CHF",
-      "d": -1.55,
+      "d": -2.21,
       "fromHigh": -4.61,
       "scope": "Pharma · Bâle · plus forte baisse du SMI",
-      "w": -3.03,
+      "w": -2.85,
       "y": 20.76,
       "ytd": 19.35
      },
@@ -1097,10 +1097,10 @@
       "yahoo": "RO.SW",
       "last": 398.8,
       "cur": "CHF",
-      "d": -1.34,
+      "d": -2.11,
       "fromHigh": -5.36,
       "scope": "Pharma et diagnostic · Bâle",
-      "w": -5.09,
+      "w": -5.36,
       "y": 20.19,
       "ytd": 19.69
      },
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 23h03 (Genève)",
+    "asof": "Mise à jour auto 07h38 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1153,10 +1153,10 @@
       "yahoo": "ASML.AS",
       "last": 1214.6,
       "cur": "€",
-      "d": -0.02,
+      "d": 2.5,
       "fromHigh": -29.44,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": -0.65,
+      "w": -1.65,
       "y": 30.46,
       "ytd": 23.15
      },
@@ -1169,10 +1169,10 @@
       "yahoo": "SAP.DE",
       "last": 184.02,
       "cur": "€",
-      "d": 0.49,
+      "d": -1.38,
       "fromHigh": -14.71,
       "scope": "Logiciels de gestion d'entreprise",
-      "w": -2.75,
+      "w": -3.68,
       "y": -12.23,
       "ytd": -8.88
      },
@@ -1185,10 +1185,10 @@
       "yahoo": "MC.PA",
       "last": 380.55,
       "cur": "€",
-      "d": -1.92,
+      "d": -1.59,
       "fromHigh": -41.64,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": -4.62,
+      "w": -4.06,
       "y": -39.22,
       "ytd": -40.71
      }
@@ -1236,47 +1236,47 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 23h03 (Genève)",
+  "asof": "Mise à jour auto 07h38 (Genève)",
   "items": [
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Dans «Agoniagraphie», le Lausannois Jacques Roman livre une ultime bataille poétique avec grandeur et panache",
-    "why": "Comédien et metteur en scène, acteur de cinéma, Jacques Roman est avant tout poète. Il poursuit un face-à-face avec la mort dans une œuvre littéraire singulière, entamée il y a plu",
-    "url": "https://www.letemps.ch/culture/livres/dans-agoniagraphie-le-lausannois-jacques-roman-livre-une-ultime-bataille-poetique-avec-grandeur-et-panache",
-    "date": "Mon, 14 Dec 2026"
+    "t": "Transmutex, «sur le chemin des déchets nucléaires, la lutte contre le cancer»",
+    "why": "La start-up genevoise n’avance pas aussi vite qu’espéré dans son projet d’énergie nucléaire au thorium, qu’elle présente comme plus sûre et plus propre que les technologies actuell",
+    "url": "https://www.letemps.ch/economie/transmutex-sur-le-chemin-des-dechets-nucleaires-la-lutte-contre-le-cancer",
+    "date": "Tue, 15 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "«Son histoire ne doit pas s’effacer totalement»: au Japon, où l’on veille jusqu’à la fin les villages mourants",
-    "why": "Un exode rural massif et le vieillissement de la population poussent de nombreux hameaux à l’extinction. Passé un certain seuil, les derniers habitants doivent se résoudre à quitte",
-    "url": "https://www.letemps.ch/societe/son-histoire-ne-doit-pas-s-effacer-totalement-au-japon-ou-l-on-veille-jusqu-a-la-fin-les-villages-mourants",
-    "date": "Mon, 14 Dec 2026"
+    "t": "La Russie? Israël? L’«Etat profond»? Sous le choc, la Serbie qui produit des armes en masse cherche des réponses après l’explosion d’une usine",
+    "why": "Des champs de bataille ukrainiens aux contrats avec Israël, l’armement serbe est florissant. Soufflée samedi près de Belgrade, l’usine d’explosifs de Barič alimente les spéculation",
+    "url": "https://www.letemps.ch/monde/europe/la-russie-israel-l-etat-profond-sous-le-choc-la-serbie-qui-produit-des-armes-en-masse-cherche-des-reponses-apres-l-explosion-d-une-usine",
+    "date": "Tue, 15 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Thomas DiNanno, sous-secrétaire d'Etat américain: «Vous n'avez plus besoin d'un doctorat en biologie» pour créer des armes biologiques dangereuses",
-    "why": "Les Etats-Unis veulent mettre fin aux recherches à haut risque et freiner la prolifération des laboratoires de biosécurité. Cette politique en cinq piliers vise à encadrer les avan",
-    "url": "https://www.letemps.ch/monde/thomas-dinanno-sous-secretaire-d-etat-americain-vous-n-avez-plus-besoin-d-un-doctorat-en-biologie-pour-creer-des-armes-biologiques-dangereuses",
-    "date": "Mon, 14 Dec 2026"
+    "t": "Entre exclusions et proximité idéologique: les sections jeunesse de l’UDC noyautées par le groupuscule d’extrême droite Junge Tat",
+    "why": "Les Jeunes UDC ont récemment exclu 16 de leurs membres, accusés d’être liés au groupuscule d’extrême droite Junge Tat. Les deux personnes à la tête de l’organisation réfutent toute",
+    "url": "https://www.letemps.ch/suisse/entre-exclusions-et-proximite-ideologique-les-sections-jeunesse-de-l-udc-noyautees-par-le-groupuscule-d-extreme-droite-junge-tat",
+    "date": "Tue, 15 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Non, tout le monde ne déteste pas les médias",
-    "why": "CHRONIQUE. Le rejet massif de l’initiative anti-SSR tout comme le large mouvement de soutien à l’audiovisuel public à Prague interrogent. Et si, contrairement à la tonalité qui s’e",
-    "url": "https://www.letemps.ch/opinions/chroniques/non-tout-le-monde-ne-deteste-pas-les-medias",
-    "date": "Mon, 14 Dec 2026"
+    "t": "En direct, Moyen-Orient – Le Maroc nomme pour la première fois une ambassadrice en Israël",
+    "why": "Le roi du Maroc, Mohammed VI, a nommé une ambassadrice en Israël, une première dans l’histoire des deux pays. Israël a approuvé une enquête indépendante sur le 7-Octobre. Suivez no",
+    "url": "https://www.letemps.ch/monde/en-direct-moyen-orient-l-armee-du-koweit-annonce-l-interception-en-cours-d-attaques-de-drones",
+    "date": "Tue, 15 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Dans un monde qui rêve de se réindustrialiser, la place suisse refuse de céder à la «subventionnite» générale",
-    "why": "ÉDITORIAL. Une trentaine d’industriels romands et les chefs cantonaux de l’économie ont rencontré Guy Parmelin à Berne ce lundi. Le but était de lui transmettre une liste de dix me",
-    "url": "https://www.letemps.ch/opinions/editoriaux/dans-un-monde-qui-reve-de-se-reindustrialiser-la-place-suisse-refuse-de-ceder-a-la-subventionnite-generale",
-    "date": "Mon, 14 Dec 2026"
+    "t": "En direct, guerre contre l’Ukraine – Kiev dénonce les «mensonges» de Vladimir Poutine après son discours devant le G20",
+    "why": "Le chef de la diplomatie ukrainienne, Andriï Sybiga, a dénoncé lundi les «mensonges» de Vladimir Poutine sur la guerre en Ukraine, après son discours devant les dirigeants du G20. ",
+    "url": "https://www.letemps.ch/monde/en-direct-guerre-contre-l-ukraine-le-premier-ministre-britannique-va-interpeller-poutine-au-g20",
+    "date": "Tue, 15 Dec 2026"
    },
    {
     "src": "Financial Times",
@@ -1323,40 +1323,40 @@
  },
  "news": [
   {
-   "t": "Nextpower’s Record Sales and the Dip Jim Cramer Would Buy",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/nextpower-record-sales-dip-jim-213523238.html?.tsrc=rss",
+   "t": "S&P 500 Echoes Tariff Tantrum and 2018 Sell-Off: Boom or Bust Next?",
+   "link": "https://beincrypto.com/sp-500-tariff-tantrum-2018-echo/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Tue, 15 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+   "link": "https://www.fool.com/investing/2026/12/14/democrats-will-soon-reclaim-control-of-congress-while-president-donald-trump-holds-veto-power-history-says-this-is-how-the-s-and-p-500-will-perform-in-this-scenario/?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Tue, 15 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-advance-tech-005018842.html?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Tue, 15 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "ETF Inflows Top $2 Trillion for the First Time",
+   "link": "http://www.etf.com/sections/weekly-etf-flows/etf-inflows-top-2-trillion-first-time?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Mon, 14 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Lowe’s Has a Growth Plan for the Housing Slump Jim Cramer Flagged",
-   "link": "https://finance.yahoo.com/real-estate/articles/lowe-growth-plan-housing-slump-213455735.html?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Mon, 14 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "Rockwell Automation Forecasts Higher Earnings With One Concern for Jim Cramer",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/rockwell-automation-forecasts-higher-earnings-213428159.html?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Mon, 14 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "Coca-Cola’s Sales Are Growing and Jim Cramer Has a Buy Level in Mind",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-sales-growing-jim-213403983.html?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Mon, 14 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "Goldman Sachs’ Earnings and the Risk Jim Cramer Thinks May Be Priced In",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-earnings-risk-jim-213341403.html?.tsrc=rss",
+   "t": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+   "link": "https://www.fool.com/investing/2026/12/14/prediction-nxp-semiconductors-will-be-one-of-the-s-and-p-500-s-best-stocks-of-2027-here-s-why-it-s-a-buy-before-the-end-of-the-year/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Mon, 14 Dec 2026",
    "r": "n",
