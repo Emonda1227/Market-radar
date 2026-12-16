@@ -1,7 +1,7 @@
 {
- "id": "2026-12-15-2315",
- "ts": "2026-12-15T23:15+01:00",
- "edition": "Soir",
+ "id": "2026-12-16-0642",
+ "ts": "2026-12-16T06:42+01:00",
+ "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 23h15 (Genève)",
+   "asof": "Mise à jour auto 06h42 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 23h15 (Genève)",
+   "asof": "Mise à jour auto 06h42 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 23h15 (Genève)",
+   "asof": "Mise à jour auto 06h42 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -241,8 +241,8 @@
      "r": "g",
      "flag": "🇯🇵",
      "name": "Nikkei 225",
-     "last": 58198.21,
-     "d": -0.83,
+     "last": 58331.34,
+     "d": 0.23,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -251,11 +251,11 @@
     },
     {
      "id": "kospi",
-     "r": "r",
+     "r": "g",
      "flag": "🇰🇷",
      "name": "Kospi",
-     "last": 5010.04,
-     "d": -2.36,
+     "last": 5066.13,
+     "d": 1.12,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -267,8 +267,8 @@
      "r": "g",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 22126.36,
-     "d": -0.45,
+     "last": 21990.75,
+     "d": -0.61,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3627.56,
-     "d": -0.04,
+     "last": 3633.69,
+     "d": 0.17,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 84489.31,
-     "d": -0.14,
+     "last": 83931.75,
+     "d": -0.63,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 23h15 (Genève)",
+   "asof": "Mise à jour auto 06h42 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 23h15 (Genève)",
+   "asof": "Mise à jour auto 06h42 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "81,9 $",
-    "d": "−1,68 %",
+    "value": "82,3 $",
+    "d": "+0,70 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -491,10 +491,10 @@
      "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 725 $ / once",
+     "value": "≈ 3 707 $ / once",
      "sub": "contrat à terme",
-     "d": "+0,96 %",
-     "last": 3725
+     "d": "−0,84 %",
+     "last": 3707
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 45 149 $",
+     "value": "≈ 44 942 $",
      "sub": "",
-     "d": "−2,48 % (24 h)",
-     "last": 45149
+     "d": "+1,22 % (24 h)",
+     "last": 44942
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,752 $",
+     "value": "≈ 0,746 $",
      "sub": "",
-     "d": "−0,56 % (24 h)",
-     "last": 0.75246
+     "d": "+0,95 % (24 h)",
+     "last": 0.745993
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0709",
-     "sub": "1 franc = 1,0709 euro",
-     "d": "−0,20 %",
-     "last": 1.0709
+     "value": "1,0693",
+     "sub": "1 franc = 1,0693 euro",
+     "d": "−0,13 %",
+     "last": 1.0693
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1540",
-     "sub": "1 franc = 1,1540 dollar",
-     "d": "0,00 %",
-     "last": 1.154
+     "value": "1,1490",
+     "sub": "1 franc = 1,1490 dollar",
+     "d": "−0,47 %",
+     "last": 1.149
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0768",
-     "sub": "1 euro = 1,0768 dollar",
-     "d": "+0,20 %",
-     "last": 1.0768
+     "value": "1,0743",
+     "sub": "1 euro = 1,0743 dollar",
+     "d": "−0,22 %",
+     "last": 1.0743
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,23 +856,23 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 23h15 (Genève)",
+    "asof": "Mise à jour auto 06h42 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
      {
       "id": "aapl",
-      "r": "g",
+      "r": "o",
       "flag": "🇺🇸",
       "name": "Apple",
       "ticker": "AAPL",
       "yahoo": "AAPL",
       "last": 327.68,
       "cur": "$",
-      "d": -1.5,
+      "d": -3.24,
       "fromHigh": -8.61,
       "scope": "iPhone, Mac, services · résiste le mieux",
-      "w": -7.45,
+      "w": -6.23,
       "y": 19.33,
       "ytd": 20.91,
       "outlook": {
@@ -882,17 +882,17 @@
      },
      {
       "id": "msft",
-      "r": "g",
+      "r": "o",
       "flag": "🇺🇸",
       "name": "Microsoft",
       "ticker": "MSFT",
       "yahoo": "MSFT",
       "last": 422.28,
       "cur": "$",
-      "d": -1.38,
+      "d": -4.01,
       "fromHigh": -24.02,
       "scope": "Logiciels et cloud Azure · partenaire d'Anthropic",
-      "w": -11.45,
+      "w": -7.91,
       "y": -11.36,
       "ytd": -10.71,
       "outlook": {
@@ -902,17 +902,17 @@
      },
      {
       "id": "nvda",
-      "r": "o",
+      "r": "r",
       "flag": "🇺🇸",
       "name": "Nvidia",
       "ticker": "NVDA",
       "yahoo": "NVDA",
       "last": 119.22,
       "cur": "$",
-      "d": -3.56,
+      "d": -6.52,
       "fromHigh": -50.17,
       "scope": "Puces pour l'IA · secoué par une affaire visant son patron",
-      "w": -8.19,
+      "w": -8.9,
       "y": -32.92,
       "ytd": -36.87,
       "outlook": {
@@ -929,10 +929,10 @@
       "yahoo": "GOOGL",
       "last": 262.57,
       "cur": "$",
-      "d": -1.51,
+      "d": -2.34,
       "fromHigh": -34.78,
       "scope": "Recherche, YouTube, cloud · investisseur dans Anthropic",
-      "w": -7.72,
+      "w": -8.75,
       "y": -14.35,
       "ytd": -16.68,
       "outlook": {
@@ -949,10 +949,10 @@
       "yahoo": "AMZN",
       "last": 250.87,
       "cur": "$",
-      "d": -0.95,
+      "d": -0.6,
       "fromHigh": -11.67,
       "scope": "Commerce en ligne, cloud AWS · investisseur dans Anthropic",
-      "w": -3.3,
+      "w": -1.72,
       "y": 12.72,
       "ytd": 10.76,
       "outlook": {
@@ -962,17 +962,17 @@
      },
      {
       "id": "meta",
-      "r": "g",
+      "r": "o",
       "flag": "🇺🇸",
       "name": "Meta",
       "ticker": "META",
       "yahoo": "META",
       "last": 657.72,
       "cur": "$",
-      "d": -0.22,
+      "d": -4.31,
       "fromHigh": -15.42,
       "scope": "Facebook, Instagram, WhatsApp",
-      "w": -0.44,
+      "w": 1.09,
       "y": 0.09,
       "ytd": 1.12,
       "outlook": {
@@ -982,17 +982,17 @@
      },
      {
       "id": "tsla",
-      "r": "g",
+      "r": "o",
       "flag": "🇺🇸",
       "name": "Tesla",
       "ticker": "TSLA",
       "yahoo": "TSLA",
       "last": 366.18,
       "cur": "$",
-      "d": 1.0,
+      "d": 4.87,
       "fromHigh": -25.25,
       "scope": "Voitures électriques, robotique",
-      "w": 0.41,
+      "w": -0.53,
       "y": -25.25,
       "ytd": -16.41,
       "outlook": {
@@ -1009,10 +1009,10 @@
       "yahoo": "AVGO",
       "last": 349.95,
       "cur": "$",
-      "d": 0.53,
+      "d": -0.24,
       "fromHigh": -27.33,
       "scope": "Puces et réseaux pour l'IA · partenaire d'Anthropic",
-      "w": 12.15,
+      "w": 12.81,
       "y": 2.53,
       "ytd": 0.67,
       "outlook": {
@@ -1025,22 +1025,22 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 23h15 (Genève)",
+    "asof": "Mise à jour auto 06h42 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
       "id": "ant",
-      "r": "o",
+      "r": "r",
       "flag": "🇺🇸",
       "name": "Anthropic",
       "ticker": "ANT",
       "yahoo": "ANT",
       "last": 129.22,
       "cur": "$",
-      "d": 4.88,
-      "fromHigh": -0.0,
+      "d": 6.23,
+      "fromHigh": 2.56,
       "scope": "Créateur de l'assistant IA Claude",
-      "w": 10.63,
+      "w": 11.7,
       "y": null,
       "ytd": null,
       "outlook": {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 23h15 (Genève)",
+    "asof": "Mise à jour auto 06h42 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1081,10 +1081,10 @@
       "yahoo": "NOVN.SW",
       "last": 130.3,
       "cur": "CHF",
-      "d": 0.62,
+      "d": -0.94,
       "fromHigh": -4.02,
       "scope": "Pharma · Bâle · plus forte baisse du SMI",
-      "w": -2.44,
+      "w": -2.43,
       "y": 21.5,
       "ytd": 20.09
      },
@@ -1097,10 +1097,10 @@
       "yahoo": "RO.SW",
       "last": 402.0,
       "cur": "CHF",
-      "d": 0.8,
+      "d": -0.54,
       "fromHigh": -4.6,
       "scope": "Pharma et diagnostic · Bâle",
-      "w": -4.47,
+      "w": -4.33,
       "y": 21.16,
       "ytd": 20.65
      },
@@ -1113,10 +1113,10 @@
       "yahoo": "UBSG.SW",
       "last": 36.22,
       "cur": "CHF",
-      "d": -2.03,
+      "d": -2.87,
       "fromHigh": -19.51,
       "scope": "Banque et gestion de fortune · Zurich",
-      "w": -3.82,
+      "w": -3.64,
       "y": 6.03,
       "ytd": -5.11
      },
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 23h15 (Genève)",
+    "asof": "Mise à jour auto 06h42 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1153,10 +1153,10 @@
       "yahoo": "ASML.AS",
       "last": 1197.4,
       "cur": "€",
-      "d": -1.42,
+      "d": -1.43,
       "fromHigh": -30.44,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": -2.09,
+      "w": -2.06,
       "y": 28.61,
       "ytd": 21.4
      },
@@ -1169,26 +1169,26 @@
       "yahoo": "SAP.DE",
       "last": 183.58,
       "cur": "€",
-      "d": -0.24,
+      "d": 0.25,
       "fromHigh": -14.91,
       "scope": "Logiciels de gestion d'entreprise",
-      "w": -3.85,
+      "w": -2.98,
       "y": -12.44,
       "ytd": -9.1
      },
      {
       "id": "mc",
-      "r": "g",
+      "r": "o",
       "flag": "🇫🇷",
       "name": "LVMH",
       "ticker": "MC",
       "yahoo": "MC.PA",
       "last": 370.4,
       "cur": "€",
-      "d": -2.67,
+      "d": -4.54,
       "fromHigh": -43.2,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": -6.24,
+      "w": -7.17,
       "y": -40.84,
       "ytd": -42.29
      }
@@ -1236,129 +1236,129 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 23h15 (Genève)",
+  "asof": "Mise à jour auto 06h42 (Genève)",
   "items": [
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Aux Etats-Unis, un agent fédéral a été inculpé pour le meurtre d’un manifestant",
-    "why": "Le fonctionnaire de la police aux frontières a été inculpé par les autorités du Minnesota pour le meurtre de l’infirmier en janvier dernierUn agent de la police américaine aux fron",
-    "url": "https://www.letemps.ch/monde/aux-etats-unis-un-agent-federal-a-ete-inculpe-pour-le-meurtre-d-un-manifestant",
-    "date": "Tue, 15 Dec 2026"
+    "t": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
+    "why": "Contrairement à l’usage, la droite et l’extrême droite espagnoles utilisent la période de transition du pouvoir pour geler les discussions au sein de l’UE. La première ministre ita",
+    "url": "https://www.letemps.ch/monde/europe/l-arrivee-au-pouvoir-de-la-droite-et-de-l-extreme-droite-en-espagne-bloque-plusieurs-reformes-en-europe",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "A Crans-Montana, la commune annonce des contrôles renforcés et de nouvelles mesures",
-    "why": "La commune de Crans-Montana a tenu sa seconde assemblée primaire depuis l’incendie du Constellation. Le Conseil communal a annoncé que 96 établissements recevant du public soumis à",
-    "url": "https://www.letemps.ch/suisse/valais/apres-le-drame-au-constellation-96-etablissements-ont-ete-controles-a-crans-montana",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Les émissions liées aux incendies au plus bas dans le monde depuis le début des relevés de Copernicus",
+    "why": "Les émissions de carbone ont atteint quelque 1320 mégatonnes en 2026. Une baisse enregistrée en Afrique et des émissions inférieures à la moyenne en Amérique du Sud ont compensé de",
+    "url": "https://www.letemps.ch/sciences/les-emissions-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-de-copernicus",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Le piratage de Nestlé prend une nouvelle dimension avec les premières actions en justice aux Etats-Unis",
-    "why": "Des plaintes sont en train d’être déposées aux Etats-Unis, notamment par un ancien employé de la multinationale. En parallèle, de plus en plus de données sont mises en ligne par tr",
-    "url": "https://www.letemps.ch/cyber/cybersecurite/le-piratage-de-nestle-prend-une-nouvelle-dimension-avec-les-premieres-actions-en-justice-aux-etats-unis",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Les Etats-Unis autorisent le premier dépistage sanguin de cancers: révolution, faux espoir ou risque de «chasse aux cancers»?",
+    "why": "REVUE DE PRESSE. L’autorité américaine du médicament a approuvé mardi le Galleri, un test commercialisé par la société Grail permettant de détecter près de 100 cancers par un simpl",
+    "url": "https://www.letemps.ch/sciences/sante/les-etats-unis-autorisent-le-premier-depistage-sanguin-de-cancers-revolution-faux-espoir-ou-risque-de-chasse-aux-cancers",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Christophe Honoré raconte sa famille dans le virtuose «Mariage au goût d’orange»: «J’aime bien l’idée d’impureté»",
-    "why": "Dans le sillage de sa pièce «Le Ciel de Nantes», Christophe Honoré ressuscite dans «Mariage au goût d’orange» les fantômes qui hantent son histoire familiale. RencontreChanger une ",
-    "url": "https://www.letemps.ch/culture/ecrans/christophe-honore-raconte-sa-famille-dans-le-virtuose-mariage-au-gout-d-orange-j-aime-bien-l-idee-d-impurete",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Dans la transition énergétique, un élan typiquement chinois et une lenteur toute suisse",
+    "why": "ANALYSE. Lundi, le Conseil fédéral a reconnu que la transition écologique en Suisse «avance moins vite que prévu» tandis qu’en Chine les objectifs en la matière sont régulièrement ",
+    "url": "https://www.letemps.ch/economie/energie/dans-la-transition-energetique-un-elan-typiquement-chinois-et-une-lenteur-toute-suisse",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Nvidia, le foot et la protection présidentielle",
-    "why": "OPINION. L’affaire du retour du disgrâcié Jensen Huang à Nvidia obtenu sur demande présidentielle et salué par les investisseurs montre qu’il faut protéger notre démocratie des nou",
-    "url": "https://www.letemps.ch/opinions/debats/nvidia-le-foot-et-la-protection-presidentielle",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Un an après l’incendie du Constellation, l’enquête pénale avance sur la question des responsabilités. Celle de la réparation, en revanche, reste entière",
+    "why": "OPINION. La table ronde mise sur pied pour aider plus vite les victimes à se reconstruire une vie ne vaudra que si elle est transparente, équitable et leur laisse du temps pour déc",
+    "url": "https://www.letemps.ch/opinions/un-an-apres-l-incendie-du-constellation-l-enquete-penale-avance-sur-la-question-des-responsabilites-celle-de-la-reparation-en-revanche-reste-entiere",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "We wish you a miserable Christmas",
-    "why": "Why markets must feel more pain for the good times to return",
-    "url": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
-    "date": "Tue, 15 Dec 2026"
+    "t": "UK fintech survivors show the value of hard-won self-knowledge",
+    "why": "Funding Circle, for example, has nearly doubled in value this year",
+    "url": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
-    "why": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
-    "url": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
-    "date": "Tue, 15 Dec 2026"
+    "t": "UK regulator apologises after scrapping car finance redress scheme",
+    "why": "FCA chief Nikhil Rathi says he is ‘sorry’ for data errors that culminated in watchdog ditching its compensation plan",
+    "url": "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
-    "why": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
-    "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
-    "date": "Tue, 15 Dec 2026"
+    "t": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+    "why": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’",
+    "url": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
-    "why": "CEO lays out plans for restoring investor confidence in UK oil major",
-    "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+    "why": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
+    "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+    "date": "Wed, 16 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "UK regulator ditches £9.1bn car finance compensation scheme",
-    "why": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
-    "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-    "date": "Tue, 15 Dec 2026"
+    "t": "Nvidia stock halves from October’s record high",
+    "why": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+    "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+    "date": "Wed, 16 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
   {
-   "t": "If a Bear Market Comes, These Utility Dividend Stocks Are the Safe Place to Be",
-   "link": "https://247wallst.com/investing/2026/12/15/if-a-bear-market-comes-these-utility-dividend-stocks-are-the-safe-place-to-be/?.tsrc=rss",
+   "t": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+   "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Tue, 15 Dec 2026",
+   "date": "Wed, 16 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
-   "link": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss",
+   "t": "Morgan Stanley's Mike Wilson Says Buy the Dip as Fed Hawkishness Peaks",
+   "link": "https://beincrypto.com/morgan-stanley-wilson-buy-the-dip/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Tue, 15 Dec 2026",
+   "date": "Wed, 16 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "The Dow just wiped out its 2026 gains",
-   "link": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow?.tsrc=rss",
+   "t": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Tue, 15 Dec 2026",
+   "date": "Wed, 16 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "How major US stock indexes fared Tuesday 12/15/2026",
-   "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html?.tsrc=rss",
+   "t": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?",
+   "link": "https://www.fool.com/investing/2026/12/15/the-federal-reserve-keeps-hiking-interest-rates-will-it-crash-the-stock-market/?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Tue, 15 Dec 2026",
+   "date": "Wed, 16 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Australian Stock Market Today: ASX Futures Flag Cautious Open On Higher Volatility Signals",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211025152.html?.tsrc=rss",
+   "t": "An Unusual Market Signal Recently Flashed For Just The 3rd Time Since 2020, Per Tom Lee. The Last Two “Times You Wanted To Be Buying The Market Hand Over Fist.”",
+   "link": "https://247wallst.com/investing/2026/12/15/an-unusual-market-signal-recently-flashed-for-just-the-3rd-time-since-2020-per-tom-lee-the-last-two-times-you-wanted-to-be-buying-the-market-hand-over-fist/?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Tue, 15 Dec 2026",
+   "date": "Wed, 16 Dec 2026",
    "r": "n",
    "why": ""
   }
