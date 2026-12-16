@@ -1,6 +1,6 @@
 {
- "id": "2026-12-16-0754",
- "ts": "2026-12-16T07:54+01:00",
+ "id": "2026-12-16-0857",
+ "ts": "2026-12-16T08:57+01:00",
  "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 07h54 (Genève)",
+   "asof": "Mise à jour auto 08h57 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 07h54 (Genève)",
+   "asof": "Mise à jour auto 08h57 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 07h54 (Genève)",
+   "asof": "Mise à jour auto 08h57 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -267,8 +267,8 @@
      "r": "g",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 21967.05,
-     "d": -0.72,
+     "last": 21958.13,
+     "d": -0.76,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3627.09,
-     "d": -0.01,
+     "last": 3622.14,
+     "d": -0.15,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 83800.97,
-     "d": -0.78,
+     "last": 83762.34,
+     "d": -0.83,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 07h54 (Genève)",
+   "asof": "Mise à jour auto 08h57 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 07h54 (Genève)",
+   "asof": "Mise à jour auto 08h57 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "82,4 $",
-    "d": "+0,71 %",
+    "value": "82,3 $",
+    "d": "+0,70 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -491,10 +491,10 @@
      "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 702 $ / once",
+     "value": "≈ 3 697 $ / once",
      "sub": "contrat à terme",
-     "d": "−0,96 %",
-     "last": 3702
+     "d": "−1,10 %",
+     "last": 3697
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 44 339 $",
+     "value": "≈ 44 485 $",
      "sub": "",
-     "d": "+1,44 % (24 h)",
-     "last": 44339
+     "d": "+0,70 % (24 h)",
+     "last": 44485
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,738 $",
+     "value": "≈ 0,743 $",
      "sub": "",
-     "d": "+0,53 % (24 h)",
-     "last": 0.737844
+     "d": "+0,99 % (24 h)",
+     "last": 0.74343
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0699",
-     "sub": "1 franc = 1,0699 euro",
-     "d": "−0,07 %",
-     "last": 1.0699
+     "value": "1,0688",
+     "sub": "1 franc = 1,0688 euro",
+     "d": "−0,18 %",
+     "last": 1.0688
     },
     {
      "id": "chfusd",
-     "r": "g",
+     "r": "o",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1495",
-     "sub": "1 franc = 1,1495 dollar",
-     "d": "−0,42 %",
-     "last": 1.1495
+     "value": "1,1483",
+     "sub": "1 franc = 1,1483 dollar",
+     "d": "−0,53 %",
+     "last": 1.1483
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0741",
-     "sub": "1 euro = 1,0741 dollar",
-     "d": "−0,24 %",
-     "last": 1.0741
+     "value": "1,0742",
+     "sub": "1 euro = 1,0742 dollar",
+     "d": "−0,23 %",
+     "last": 1.0742
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 07h54 (Genève)",
+    "asof": "Mise à jour auto 08h57 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 07h54 (Genève)",
+    "asof": "Mise à jour auto 08h57 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 07h54 (Genève)",
+    "asof": "Mise à jour auto 08h57 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 07h54 (Genève)",
+    "asof": "Mise à jour auto 08h57 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,8 +1236,24 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 07h54 (Genève)",
+  "asof": "Mise à jour auto 08h57 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Le PDG de Nvidia admet de nouvelles liaisons extraconjugales devant une commission parlementaire américaine",
+    "why": "Jensen Huang a révélé des relations avec plusieurs ressortissantes étrangères lors d&#39;une audition à huis clos, selon le «New York Times». Le titre du géant des puces a perdu 50",
+    "url": "https://www.letemps.ch/cyber/le-pdg-de-nvidia-admet-de-nouvelles-liaisons-extraconjugales-devant-une-commission-parlementaire-americaine",
+    "date": "Wed, 16 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Algues géantes décimées, éponges rôties et oursins évanouis: «El Niño» dévaste la biodiversité marine de Californie",
+    "why": "Sur la côte de San Diego, l’océan Pacifique atteint des records de chaleur historiques. La forêt de varechs géants, joyau de biodiversité, est rasée à blanc par un «El Niño» qui po",
+    "url": "https://www.letemps.ch/sciences/environnement/algues-geantes-decimees-eponges-roties-et-oursins-evanouis-el-nino-devaste-la-biodiversite-marine-de-californie",
+    "date": "Wed, 16 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1260,22 +1276,6 @@
     "t": "Et si, en 2027, on arrêtait de pratiquer la misopédie, ce mépris envers les enfants qui légitime des comportements violents?",
     "why": "CHRONIQUE. Obnubilée par les notions d’«enfant-roi», notre société véhicule un discours totalement contraire à la réalité. En cause? L’adultisme, cette idée selon laquelle la raiso",
     "url": "https://www.letemps.ch/opinions/chroniques/et-si-en-2027-on-arretait-de-pratiquer-la-misopedie-ce-mepris-envers-les-enfants-qui-legitime-des-comportements-violents",
-    "date": "Wed, 16 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "L’arrivée au pouvoir de la droite et de l’extrême droite en Espagne bloque plusieurs réformes en Europe",
-    "why": "Contrairement à l’usage, la droite et l’extrême droite espagnoles utilisent la période de transition du pouvoir pour geler les discussions au sein de l’UE. La première ministre ita",
-    "url": "https://www.letemps.ch/monde/europe/l-arrivee-au-pouvoir-de-la-droite-et-de-l-extreme-droite-en-espagne-bloque-plusieurs-reformes-en-europe",
-    "date": "Wed, 16 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Les émissions liées aux incendies au plus bas dans le monde depuis le début des relevés de Copernicus",
-    "why": "Les émissions de carbone ont atteint quelque 1320 mégatonnes en 2026. Une baisse enregistrée en Afrique et des émissions inférieures à la moyenne en Amérique du Sud ont compensé de",
-    "url": "https://www.letemps.ch/sciences/les-emissions-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-de-copernicus",
     "date": "Wed, 16 Dec 2026"
    },
    {
