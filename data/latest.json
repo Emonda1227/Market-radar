@@ -1,6 +1,6 @@
 {
- "id": "2026-12-17-0643",
- "ts": "2026-12-17T06:43+01:00",
+ "id": "2026-12-17-0755",
+ "ts": "2026-12-17T07:55+01:00",
  "edition": "Matin",
  "overall": "r",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 06h43 (Genève)",
+   "asof": "Mise à jour auto 07h55 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 06h43 (Genève)",
+   "asof": "Mise à jour auto 07h55 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 06h43 (Genève)",
+   "asof": "Mise à jour auto 07h55 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -241,8 +241,8 @@
      "r": "o",
      "flag": "🇯🇵",
      "name": "Nikkei 225",
-     "last": 59607.06,
-     "d": 2.71,
+     "last": 59765.96,
+     "d": 2.99,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -251,11 +251,11 @@
     },
     {
      "id": "kospi",
-     "r": "g",
+     "r": "o",
      "flag": "🇰🇷",
      "name": "Kospi",
-     "last": 5131.92,
-     "d": 1.83,
+     "last": 5153.66,
+     "d": 2.26,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -264,11 +264,11 @@
     },
     {
      "id": "hsi",
-     "r": "r",
+     "r": "o",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 21876.02,
-     "d": -2.04,
+     "last": 21916.63,
+     "d": -1.86,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3619.21,
-     "d": -0.37,
+     "last": 3618.06,
+     "d": -0.4,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 83362.2,
-     "d": -0.21,
+     "last": 83585.45,
+     "d": 0.06,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 06h43 (Genève)",
+   "asof": "Mise à jour auto 07h55 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 06h43 (Genève)",
+   "asof": "Mise à jour auto 07h55 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -461,11 +461,11 @@
    },
    {
     "id": "brent",
-    "r": "o",
+    "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "86,4 $",
-    "d": "+2,10 %",
+    "value": "86,1 $",
+    "d": "+1,82 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -491,10 +491,10 @@
      "r": "o",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 696 $ / once",
+     "value": "≈ 3 701 $ / once",
      "sub": "contrat à terme",
-     "d": "+1,58 %",
-     "last": 3696
+     "d": "+1,71 %",
+     "last": 3701
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 45 048 $",
+     "value": "≈ 45 185 $",
      "sub": "",
-     "d": "+0,22 % (24 h)",
-     "last": 45048
+     "d": "+1,95 % (24 h)",
+     "last": 45185
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,746 $",
+     "value": "≈ 0,753 $",
      "sub": "",
-     "d": "+0,02 % (24 h)",
-     "last": 0.745935
+     "d": "+2,10 % (24 h)",
+     "last": 0.753236
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0726",
-     "sub": "1 franc = 1,0726 euro",
-     "d": "−0,11 %",
-     "last": 1.0726
+     "value": "1,0725",
+     "sub": "1 franc = 1,0725 euro",
+     "d": "−0,12 %",
+     "last": 1.0725
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1459",
-     "sub": "1 franc = 1,1459 dollar",
-     "d": "−0,11 %",
-     "last": 1.1459
+     "value": "1,1456",
+     "sub": "1 franc = 1,1456 dollar",
+     "d": "−0,14 %",
+     "last": 1.1456
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0680",
-     "sub": "1 euro = 1,0680 dollar",
-     "d": "+0,05 %",
-     "last": 1.068
+     "value": "1,0679",
+     "sub": "1 euro = 1,0679 dollar",
+     "d": "+0,04 %",
+     "last": 1.0679
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 06h43 (Genève)",
+    "asof": "Mise à jour auto 07h55 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 06h43 (Genève)",
+    "asof": "Mise à jour auto 07h55 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 06h43 (Genève)",
+    "asof": "Mise à jour auto 07h55 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 06h43 (Genève)",
+    "asof": "Mise à jour auto 07h55 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,8 +1236,32 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 06h43 (Genève)",
+  "asof": "Mise à jour auto 07h55 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Trump oppose son veto à une loi sur la transparence du dossier Epstein votée quasi à l’unanimité par le Congrès",
+    "why": "Le président a bloqué in extremis ce texte qui contraignait le ministère de la Justice à publier l’intégralité du dossier du criminel sexuel, mort en prison en 2019. Un bras de fer",
+    "url": "https://www.letemps.ch/monde/ameriques/trump-oppose-son-veto-a-une-loi-sur-la-transparence-du-dossier-epstein-votee-quasi-a-l-unanimite-par-le-congres",
+    "date": "Thu, 17 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Démographie: la Suisse est-elle prête à bien vieillir?",
+    "why": "HEIDI.NEWS. Notre consultante chinoise imaginaire découvre comment la Suisse prend soin de ses aînés et se demande si elle est vraiment prête à les voir devenir beaucoup plus nombr",
+    "url": "https://www.letemps.ch/heidi/demographie-la-suisse-est-elle-prete-a-bien-vieillir",
+    "date": "Thu, 17 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "«Je préfère que les patients nécessitant une évaluation nous appellent directement plutôt que de passer par le filtre d’une IA», alerte un urgentiste genevois",
+    "why": "À Genève, la Centrale Santé constate une hausse des appels non vitaux provenant de patients ayant d’abord consulté une intelligence artificielle, certains laissant même un assistan",
+    "url": "https://www.letemps.ch/cyber/intelligence-artificielle/je-prefere-que-les-patients-necessitant-une-evaluation-nous-appellent-directement-plutot-que-de-passer-par-le-filtre-d-une-ia-alerte-un-urgentiste-genevois",
+    "date": "Thu, 17 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1255,27 +1279,27 @@
     "date": "Thu, 17 Dec 2026"
    },
    {
-    "src": "Le Temps",
+    "src": "Financial Times",
     "r": "n",
-    "t": "Singapour, entre jardins futuristes, architecture et saveurs d’Asie",
-    "why": "A Singapour, les gratte-ciel côtoient les jardins tropicaux et les mets savoureux mettent en lumière les multiples influences culturelles de la cité-Etat. Des spectaculaires Supert",
-    "url": "https://www.letemps.ch/societe/singapour-entre-jardins-futuristes-architecture-et-saveurs-d-asie",
+    "t": "Europe’s monetary plumbing",
+    "why": "Plus, the tightening US job market",
+    "url": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
     "date": "Thu, 17 Dec 2026"
    },
    {
-    "src": "Le Temps",
+    "src": "Financial Times",
     "r": "n",
-    "t": "Charles Wyplosz: «Combiner Etat-providence et impôts bas n’est pas possible»",
-    "why": "Face à une dette publique écrasante, la France voit son Etat-providence remis en question. Parmi les solutions proposées, un frein à l’endettement comme la Suisse le pratique. Mais",
-    "url": "https://www.letemps.ch/economie/charles-wyplosz-combiner-etat-providence-et-impots-bas-n-est-pas-possible",
+    "t": "Reliance and Repsol join forces to drill Venezuelan oil",
+    "why": "India’s state-owned group ONGC will be part of the venture to develop crude reserves",
+    "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
     "date": "Thu, 17 Dec 2026"
    },
    {
-    "src": "Le Temps",
+    "src": "Financial Times",
     "r": "n",
-    "t": "En graphiques – Services publics, dette, pouvoir d’achat… le match franco-suisse des indicateurs pour comprendre pourquoi la France va si mal",
-    "why": "Déficits, dépenses, salaires… en vingt-cinq ans, la France et la Suisse ont suivi des trajectoires opposées, et l’écart n’est pas toujours là où on l’attend. Alors que les crises s",
-    "url": "https://www.letemps.ch/monde/france/en-graphiques-services-publics-dette-pouvoir-d-achat-le-match-franco-suisse-des-indicateurs-pour-comprendre-pourquoi-la-france-va-si-mal",
+    "t": "Miss the short sellers yet?",
+    "why": "This could have been the year of the bear",
+    "url": "https://www.ft.com/content/5c786d9a-fc8a-4a87-a435-9c8f8878bf3f",
     "date": "Thu, 17 Dec 2026"
    },
    {
@@ -1293,35 +1317,19 @@
     "why": "It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders",
     "url": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
     "date": "Thu, 17 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "The ghosts of corrections past",
-    "why": "If things get worse for stocks, the Fed won’t be able to save us",
-    "url": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-    "date": "Thu, 17 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "CVC sues rival investors alleging they seized UK outdoor furniture business",
-    "why": "Investors led by the private capital giant say they were forced to sell their shares in Keter at a knockdown price",
-    "url": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
-    "date": "Thu, 17 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
-    "why": "Past deals involving the private equity group offer clues for easyJet’s executives on what to expect",
-    "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
-    "date": "Thu, 17 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
+  {
+   "t": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+   "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Thu, 17 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
   {
    "t": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
    "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
@@ -1349,14 +1357,6 @@
   {
    "t": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
    "link": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Thu, 17 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "U.S. stock futures upbeat after tech rebound boosts Wall St",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 17 Dec 2026",
    "r": "n",
