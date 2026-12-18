@@ -1,6 +1,6 @@
 {
- "id": "2026-12-18-1143",
- "ts": "2026-12-18T11:43+01:00",
+ "id": "2026-12-18-1238",
+ "ts": "2026-12-18T12:38+01:00",
  "edition": "Midi",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 11h43 (Genève)",
+   "asof": "Mise à jour auto 12h38 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -43,8 +43,8 @@
      "r": "g",
      "flag": "🇪🇺",
      "name": "Euro Stoxx 50",
-     "last": 6075.49,
-     "d": 0.4,
+     "last": 6083.54,
+     "d": 0.53,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -56,8 +56,8 @@
      "r": "g",
      "flag": "🇪🇺",
      "name": "STOXX Europe 600",
-     "last": 639.01,
-     "d": 0.39,
+     "last": 640.3,
+     "d": 0.59,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -82,8 +82,8 @@
      "r": "g",
      "flag": "🇨🇭",
      "name": "SMI",
-     "last": 14717.94,
-     "d": 0.34,
+     "last": 14740.5,
+     "d": 0.49,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -95,8 +95,8 @@
      "r": "g",
      "flag": "🇩🇪",
      "name": "DAX",
-     "last": 25277.0,
-     "d": 0.4,
+     "last": 25334.18,
+     "d": 0.63,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -108,8 +108,8 @@
      "r": "g",
      "flag": "🇫🇷",
      "name": "CAC 40",
-     "last": 8104.18,
-     "d": 0.37,
+     "last": 8116.09,
+     "d": 0.52,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -121,8 +121,8 @@
      "r": "g",
      "flag": "🇬🇧",
      "name": "FTSE 100",
-     "last": 10626.93,
-     "d": 0.29,
+     "last": 10635.05,
+     "d": 0.37,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -134,8 +134,8 @@
      "r": "g",
      "flag": "🇮🇹",
      "name": "FTSE MIB",
-     "last": 49403.11,
-     "d": 0.32,
+     "last": 49423.23,
+     "d": 0.36,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -147,8 +147,8 @@
      "r": "g",
      "flag": "🇪🇸",
      "name": "IBEX 35",
-     "last": 18922.2,
-     "d": 0.45,
+     "last": 18940.4,
+     "d": 0.54,
      "w": null,
      "ytd": null,
      "open": "09:00",
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 11h43 (Genève)",
+   "asof": "Mise à jour auto 12h38 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 11h43 (Genève)",
+   "asof": "Mise à jour auto 12h38 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 11h43 (Genève)",
+   "asof": "Mise à jour auto 12h38 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 11h43 (Genève)",
+   "asof": "Mise à jour auto 12h38 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -421,8 +421,8 @@
     "r": "o",
     "flag": "🇺🇸",
     "name": "VIX",
-    "last": 20.83,
-    "d": 2.21,
+    "last": 20.85,
+    "d": 2.31,
     "open": "15:30",
     "close": "22:00",
     "scope": "Nervosité attendue sur le S&P 500 (30 jours) · valeur du 18/11"
@@ -465,7 +465,7 @@
     "flag": "🛢️",
     "name": "Brent",
     "value": "87,1 $",
-    "d": "−0,67 %",
+    "d": "−0,71 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -491,10 +491,10 @@
      "r": "o",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 664 $ / once",
+     "value": "≈ 3 670 $ / once",
      "sub": "contrat à terme",
-     "d": "−1,88 %",
-     "last": 3664
+     "d": "−1,72 %",
+     "last": 3670
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 44 423 $",
+     "value": "≈ 44 458 $",
      "sub": "",
-     "d": "−2,29 % (24 h)",
-     "last": 44423
+     "d": "−2,70 % (24 h)",
+     "last": 44458
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,759 $",
+     "value": "≈ 0,758 $",
      "sub": "",
-     "d": "−0,50 % (24 h)",
-     "last": 0.758692
+     "d": "−0,69 % (24 h)",
+     "last": 0.758477
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0749",
-     "sub": "1 franc = 1,0749 euro",
-     "d": "+0,05 %",
-     "last": 1.0749
+     "value": "1,0754",
+     "sub": "1 franc = 1,0754 euro",
+     "d": "+0,09 %",
+     "last": 1.0754
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1528",
-     "sub": "1 franc = 1,1528 dollar",
+     "value": "1,1529",
+     "sub": "1 franc = 1,1529 dollar",
      "d": "−0,10 %",
-     "last": 1.1528
+     "last": 1.1529
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0722",
-     "sub": "1 euro = 1,0722 dollar",
-     "d": "−0,08 %",
-     "last": 1.0722
+     "value": "1,0718",
+     "sub": "1 euro = 1,0718 dollar",
+     "d": "−0,12 %",
+     "last": 1.0718
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 11h43 (Genève)",
+    "asof": "Mise à jour auto 12h38 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 11h43 (Genève)",
+    "asof": "Mise à jour auto 12h38 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 11h43 (Genève)",
+    "asof": "Mise à jour auto 12h38 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1063,14 +1063,14 @@
       "name": "Nestlé",
       "ticker": "NESN",
       "yahoo": "NESN.SW",
-      "last": 84.52,
+      "last": 84.58,
       "cur": "CHF",
-      "d": 0.02,
-      "fromHigh": -4.32,
+      "d": 0.09,
+      "fromHigh": -4.26,
       "scope": "Alimentation · Vevey",
-      "w": -3.2,
-      "y": 5.81,
-      "ytd": 10.57
+      "w": -3.13,
+      "y": 5.88,
+      "ytd": 10.65
      },
      {
       "id": "novn",
@@ -1079,14 +1079,14 @@
       "name": "Novartis",
       "ticker": "NOVN",
       "yahoo": "NOVN.SW",
-      "last": 129.9,
+      "last": 130.18,
       "cur": "CHF",
-      "d": 0.45,
-      "fromHigh": -4.32,
+      "d": 0.67,
+      "fromHigh": -4.11,
       "scope": "Pharma · Bâle · plus forte baisse du SMI",
-      "w": -1.25,
-      "y": 20.57,
-      "ytd": 19.72
+      "w": -1.03,
+      "y": 20.83,
+      "ytd": 19.98
      },
      {
       "id": "rog",
@@ -1095,14 +1095,14 @@
       "name": "Roche",
       "ticker": "ROG",
       "yahoo": "RO.SW",
-      "last": 408.4,
+      "last": 410.0,
       "cur": "CHF",
-      "d": 0.49,
-      "fromHigh": -3.08,
+      "d": 0.89,
+      "fromHigh": -2.71,
       "scope": "Pharma et diagnostic · Bâle",
-      "w": 1.04,
-      "y": 23.76,
-      "ytd": 22.57
+      "w": 1.43,
+      "y": 24.24,
+      "ytd": 23.05
      },
      {
       "id": "ubsg",
@@ -1111,14 +1111,14 @@
       "name": "UBS",
       "ticker": "UBSG",
       "yahoo": "UBSG.SW",
-      "last": 37.2,
+      "last": 37.18,
       "cur": "CHF",
-      "d": 0.32,
-      "fromHigh": -17.33,
+      "d": 0.27,
+      "fromHigh": -17.38,
       "scope": "Banque et gestion de fortune · Zurich",
-      "w": -0.24,
-      "y": 1.36,
-      "ytd": -2.54
+      "w": -0.29,
+      "y": 1.31,
+      "ytd": -2.59
      },
      {
       "id": "abbn",
@@ -1127,21 +1127,21 @@
       "name": "ABB",
       "ticker": "ABBN",
       "yahoo": "ABBN.SW",
-      "last": 68.96,
+      "last": 68.92,
       "cur": "CHF",
-      "d": 0.64,
-      "fromHigh": -22.13,
+      "d": 0.58,
+      "fromHigh": -22.18,
       "scope": "Électrification et automatisation · valeur vers 9h45",
-      "w": 1.06,
-      "y": 18.65,
-      "ytd": 12.61
+      "w": 1.0,
+      "y": 18.58,
+      "ytd": 12.54
      }
     ]
    },
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 11h43 (Genève)",
+    "asof": "Mise à jour auto 12h38 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1151,14 +1151,14 @@
       "name": "ASML",
       "ticker": "ASML",
       "yahoo": "ASML.AS",
-      "last": 1301.2,
+      "last": 1304.8,
       "cur": "€",
-      "d": 0.17,
-      "fromHigh": -24.41,
+      "d": 0.45,
+      "fromHigh": -24.2,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": 7.11,
-      "y": 45.76,
-      "ytd": 31.93
+      "w": 7.41,
+      "y": 46.16,
+      "ytd": 32.29
      },
      {
       "id": "sap",
@@ -1167,14 +1167,14 @@
       "name": "SAP",
       "ticker": "SAP",
       "yahoo": "SAP.DE",
-      "last": 184.9,
+      "last": 185.54,
       "cur": "€",
-      "d": 0.85,
-      "fromHigh": -14.3,
+      "d": 1.2,
+      "fromHigh": -14.0,
       "scope": "Logiciels de gestion d'entreprise",
-      "w": 0.97,
-      "y": -11.72,
-      "ytd": -8.44
+      "w": 1.32,
+      "y": -11.42,
+      "ytd": -8.13
      },
      {
       "id": "mc",
@@ -1183,14 +1183,14 @@
       "name": "LVMH",
       "ticker": "MC",
       "yahoo": "MC.PA",
-      "last": 364.25,
+      "last": 366.05,
       "cur": "€",
-      "d": 0.36,
-      "fromHigh": -44.14,
+      "d": 0.85,
+      "fromHigh": -43.87,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": -6.12,
-      "y": -42.85,
-      "ytd": -43.25
+      "w": -5.66,
+      "y": -42.57,
+      "ytd": -42.97
      }
     ]
    }
@@ -1236,8 +1236,24 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 11h43 (Genève)",
+  "asof": "Mise à jour auto 12h38 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "Afin de les sauver, des millions de graines de la flore menacée de Suisse sont stockées dans les sous-sols du Jardin botanique de Genève",
+    "why": "De la récolte à la conservation, en passant par la multiplication, les jardiniers et les scientifiques du Jardin botanique de Genève travaillent depuis vingt-cinq ans à sauvegarder",
+    "url": "https://www.letemps.ch/sciences/afin-de-les-sauver-des-millions-de-graines-de-la-flore-menacee-de-suisse-sont-stockees-dans-les-sous-sols-du-jardin-botanique-de-geneve",
+    "date": "Fri, 18 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "La verticalisation des villes: un enjeu renouvelé de sécurité à repenser",
+    "why": "OPINION. Alors que les tours se multiplient dans les villes, les nouvelles menaces de drones, d’attaques hybrides contre les réseaux de communication, exigent de repenser la vertic",
+    "url": "https://www.letemps.ch/opinions/la-verticalisation-des-villes-un-enjeu-renouvele-de-securite-a-repenser",
+    "date": "Fri, 18 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1263,19 +1279,19 @@
     "date": "Fri, 18 Dec 2026"
    },
    {
-    "src": "Le Temps",
+    "src": "Financial Times",
     "r": "n",
-    "t": "Le chanteur et compositeur français William Sheller est décédé à 80 ans",
-    "why": "William Sheller, chanteur et compositeur français, est décédé à 80 ans jeudi, a annoncé sa fille. Il était connu pour ses titres «Rock’n’Dollars» ou «Un homme heureux»Le chanteur e",
-    "url": "https://www.letemps.ch/culture/le-chanteur-et-compositeur-francais-william-sheller-est-decede-a-80-ans",
+    "t": "US tech stocks set to weaken after one-day surge",
+    "why": "Markets extend uncertain run as investors grapple with outlook for AI",
+    "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
     "date": "Fri, 18 Dec 2026"
    },
    {
-    "src": "Le Temps",
+    "src": "Financial Times",
     "r": "n",
-    "t": "La Convention collective de travail de la distribution étendue à tout le secteur, un modèle à suivre?",
-    "why": "Le Conseil fédéral a déclaré de force obligatoire générale la Convention collective de travail du secteur de la distribution dès janvier. Une extension que saluent les représentant",
-    "url": "https://www.letemps.ch/economie/la-convention-collective-de-travail-de-la-distribution-etendue-a-tout-le-secteur-un-modele-a-suivre",
+    "t": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+    "why": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+    "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
     "date": "Fri, 18 Dec 2026"
    },
    {
@@ -1284,14 +1300,6 @@
     "t": "Bank of Japan raises rates to 31-year high",
     "why": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
     "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "US tech stocks set to slide after one-day surge",
-    "why": "Markets extend volatile run as investors grapple with outlook for AI",
-    "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
     "date": "Fri, 18 Dec 2026"
    },
    {
@@ -1309,19 +1317,27 @@
     "why": "Plus, the BoE’s real inflation target",
     "url": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
     "date": "Fri, 18 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
-    "why": "Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’",
-    "url": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
+  {
+   "t": "The stock market just staged a monster rally. Don't believe the hype",
+   "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Fri, 18 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
+  {
+   "t": "If I Could Tell Every Investor 1 Thing About Stock Market Corrections, It's This",
+   "link": "https://www.fool.com/investing/2026/12/18/if-i-could-tell-every-investor-1-thing-about-stock-market-corrections-its-this/?.tsrc=rss",
+   "src": "Yahoo Finance",
+   "date": "Fri, 18 Dec 2026",
+   "r": "n",
+   "why": ""
+  },
   {
    "t": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027",
    "link": "https://www.fool.com/investing/2026/12/18/stock-market-investors-bad-news-president-trumps-economy/?.tsrc=rss",
@@ -1341,22 +1357,6 @@
   {
    "t": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
    "link": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "Your S&P 500 ETF Might Be Hiding a Sneaky Risk. What Investors Need to Know Right Now.",
-   "link": "https://www.fool.com/investing/2026/12/18/sp-500-etf-hiding-sneaky-risk-what-investors-need-to-know-now/?.tsrc=rss",
-   "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
-   "r": "n",
-   "why": ""
-  },
-  {
-   "t": "4 Investing Goals Worth Setting Before January",
-   "link": "https://www.fool.com/investing/2026/12/18/4-investing-goals-worth-setting-before-january/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 18 Dec 2026",
    "r": "n",
