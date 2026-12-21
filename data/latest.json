@@ -1,7 +1,7 @@
 {
- "id": "2026-12-18-2306",
- "ts": "2026-12-18T23:06+01:00",
- "edition": "Soir",
+ "id": "2026-12-21-0658",
+ "ts": "2026-12-21T06:58+01:00",
+ "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 23h06 (Genève)",
+   "asof": "Mise à jour auto 06h58 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 23h06 (Genève)",
+   "asof": "Mise à jour auto 06h58 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 23h06 (Genève)",
+   "asof": "Mise à jour auto 06h58 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -241,8 +241,8 @@
      "r": "g",
      "flag": "🇯🇵",
      "name": "Nikkei 225",
-     "last": 60482.35,
-     "d": 1.2,
+     "last": 61440.44,
+     "d": 1.58,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -251,11 +251,11 @@
     },
     {
      "id": "kospi",
-     "r": "g",
+     "r": "o",
      "flag": "🇰🇷",
      "name": "Kospi",
-     "last": 5150.48,
-     "d": -0.06,
+     "last": 5278.38,
+     "d": 2.48,
      "w": null,
      "ytd": null,
      "open": "01:00",
@@ -267,8 +267,8 @@
      "r": "g",
      "flag": "🇭🇰",
      "name": "Hang Seng",
-     "last": 22006.64,
-     "d": 0.23,
+     "last": 22150.95,
+     "d": 0.66,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -280,8 +280,8 @@
      "r": "g",
      "flag": "🇨🇳",
      "name": "Shanghai Composite",
-     "last": 3619.74,
-     "d": -0.07,
+     "last": 3623.1,
+     "d": 0.09,
      "w": null,
      "ytd": null,
      "open": "02:30",
@@ -293,8 +293,8 @@
      "r": "g",
      "flag": "🇮🇳",
      "name": "Sensex",
-     "last": 83912.12,
-     "d": 0.45,
+     "last": 83343.5,
+     "d": -0.37,
      "w": null,
      "ytd": null,
      "open": "04:45",
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 23h06 (Genève)",
+   "asof": "Mise à jour auto 06h58 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 23h06 (Genève)",
+   "asof": "Mise à jour auto 06h58 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -464,8 +464,8 @@
     "r": "g",
     "flag": "🛢️",
     "name": "Brent",
-    "value": "88,2 $",
-    "d": "+0,55 %",
+    "value": "87,9 $",
+    "d": "+0,14 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -488,13 +488,13 @@
    "rows": [
     {
      "id": "gold",
-     "r": "o",
+     "r": "g",
      "flag": "🥇",
      "name": "Or",
-     "value": "≈ 3 676 $ / once",
+     "value": "≈ 3 673 $ / once",
      "sub": "contrat à terme",
-     "d": "−1,56 %",
-     "last": 3676
+     "d": "−0,13 %",
+     "last": 3673
     }
    ],
    "note": "L'or se stabilise après sa chute d'hier (environ −3 %). Il a touché environ 3 693 $ ce matin, son plus bas depuis 14 mois, avant de remonter légèrement. Le répit reste fragile tant que le dollar et les taux montent."
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 46 022 $",
+     "value": "≈ 45 746 $",
      "sub": "",
-     "d": "+0,35 % (24 h)",
-     "last": 46022
+     "d": "−1,41 % (24 h)",
+     "last": 45746
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,779 $",
+     "value": "≈ 0,769 $",
      "sub": "",
-     "d": "+0,15 % (24 h)",
-     "last": 0.778572
+     "d": "−1,56 % (24 h)",
+     "last": 0.768737
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0780",
-     "sub": "1 franc = 1,0780 euro",
-     "d": "+0,34 %",
-     "last": 1.078
+     "value": "1,0786",
+     "sub": "1 franc = 1,0786 euro",
+     "d": "+0,06 %",
+     "last": 1.0786
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1504",
-     "sub": "1 franc = 1,1504 dollar",
-     "d": "−0,31 %",
-     "last": 1.1504
+     "value": "1,1531",
+     "sub": "1 franc = 1,1531 dollar",
+     "d": "+0,23 %",
+     "last": 1.1531
     },
     {
      "id": "eurusd",
-     "r": "o",
+     "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0671",
-     "sub": "1 euro = 1,0671 dollar",
-     "d": "−0,56 %",
-     "last": 1.0671
+     "value": "1,0689",
+     "sub": "1 euro = 1,0689 dollar",
+     "d": "+0,17 %",
+     "last": 1.0689
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 23h06 (Genève)",
+    "asof": "Mise à jour auto 06h58 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 23h06 (Genève)",
+    "asof": "Mise à jour auto 06h58 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 23h06 (Genève)",
+    "asof": "Mise à jour auto 06h58 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 23h06 (Genève)",
+    "asof": "Mise à jour auto 06h58 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,129 +1236,129 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 23h06 (Genève)",
+  "asof": "Mise à jour auto 06h58 (Genève)",
   "items": [
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Le budget de l’Etat français pour 2027 définitivement adopté après l’échec des motions de censure de la gauche",
-    "why": "Les députés du Rassemblement national se sont abstenus, privant la gauche de la majorité pour faire tomber le gouvernement. Le gouvernement salue un texte qui vise à ramener le déf",
-    "url": "https://www.letemps.ch/monde/france/le-budget-de-l-etat-francais-pour-2027-definitivement-adopte-apres-l-echec-des-motions-de-censure-de-la-gauche",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Avec six accidents mortels, 2026 est une année noire pour les transports publics zurichois",
+    "why": "En l’espace de quelques jours, deux piétons ont perdu la vie, percutés par un tram en ville de Zurich. Le nombre des accidents est globalement en hausse en Suisse et plusieurs init",
+    "url": "https://www.letemps.ch/suisse/suisse-alemanique/avec-six-accidents-mortels-2026-est-une-annee-noire-pour-les-transports-publics-zurichois",
+    "date": "Mon, 21 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Dans «Signé Irène», Vincent Almendros rend hommage à Irène Lindon, femme de lettres intransigeante et passionnée",
-    "why": "Irène Lindon, disparue en 2025, a dirigé les Editions de Minuit de 2001 à 2021. L’auteur dresse un portrait bref mais vif de celle qui a publié quatre de ses livresElle refusait qu",
-    "url": "https://www.letemps.ch/culture/livres/dans-signe-irene-vincent-almendros-rend-hommage-a-irene-lindon-femme-de-lettres-intransigeante-et-passionnee",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Et soudain, une lueur",
+    "why": "CHRONIQUE. Qu’est-ce que l’actualité, sachant qu’il peut suffire de pas grand-chose pour inverser la marche de l’inéluctable? Un éclat blanc toutes les cinq secondes en est peut-êt",
+    "url": "https://www.letemps.ch/opinions/chroniques/et-soudain-une-lueur",
+    "date": "Mon, 21 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Christian Cardon, directeur de la Fondation Beloved: «Il y a encore beaucoup à faire pour reconnaître le traumatisme psychique lié au drame de Crans-Montana»",
-    "why": "Après avoir été porte-parole du CICR, le Belge est d’une certaine manière devenu celui des victimes du drame du Constellation. Pour la Fondation Beloved, il les rencontre, les acco",
-    "url": "https://www.letemps.ch/suisse/valais/christian-cardon-directeur-de-la-fondation-beloved-il-y-a-encore-beaucoup-a-faire-pour-reconnaitre-le-traumatisme-psychique-lie-au-drame-de-crans-montana",
-    "date": "Fri, 18 Dec 2026"
+    "t": "«On ne sait presque rien de ce qui se passe dans la société russe»",
+    "why": "Eminent spécialiste de la Russie, Ulrich Schmid, professeur à l’Université de Saint-Gall, évoque les difficultés des chercheurs occidentaux qui n’ont plus accès à ce pays et livre ",
+    "url": "https://www.letemps.ch/monde/europe/on-ne-sait-presque-rien-de-ce-qui-se-passe-dans-la-societe-russe",
+    "date": "Mon, 21 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "«Los que ya no están» (ceux qui ne sont plus là), par Fernand Melgar",
-    "why": "OPINION. Il y a 8 ans, le cinéaste Fernand Melgar publiait une photo des dealers de son quartier sur Facebook; condamné par plus de 200 professionnels du cinéma, il décida de lui-m",
-    "url": "https://www.letemps.ch/opinions/los-que-ya-no-estan-ceux-qui-ne-sont-plus-la-par-fernand-melgar",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Au Soudan, des frappes sur un camp de déplacés font des dizaines de morts",
+    "why": "Samedi, un terrain de football et un marché du camp de Nyala, la capitale de l&#39;Etat du Darfour-Sud, ont été ciblés par des drones. Ces derniers mois, l&#39;armée et les FSR ont",
+    "url": "https://www.letemps.ch/monde/au-soudan-des-frappes-sur-un-camp-de-deplaces-font-des-dizaines-de-morts",
+    "date": "Mon, 21 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Surprise: Swisscom fait transiter les messages RCS, successeurs des SMS, par les infrastructures de Google",
-    "why": "L’opérateur propose depuis cette semaine à ses clients la possibilité d’envoyer les RCS, sortes de super SMS multimédia, via son réseau. Tous les messages seront traités hors de Su",
-    "url": "https://www.letemps.ch/cyber/surprise-swisscom-fait-transiter-les-messages-rcs-successeurs-des-sms-par-les-infrastructures-de-google",
-    "date": "Fri, 18 Dec 2026"
+    "t": "SpaceX reporte le lancement de sa mégafusée Starship «en raison d'un problème au sol»",
+    "why": "Si la fuite dans le système d&#39;alimentation au sol est vite réparée, le vol test de la mégafusée pourrait avoir lieu lundi. SpaceX doit tenter pour la première fois de rattraper",
+    "url": "https://www.letemps.ch/sciences/spacex-reporte-le-lancement-de-sa-megafusee-starship-en-raison-d-un-probleme-au-sol",
+    "date": "Mon, 21 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "US stocks extend gains after one-day surge",
-    "why": "Wall Street reverses early losses to add to Thursday’s big rally",
-    "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Is the tech sell-off over?",
+    "why": "Market Questions is the FT’s guide to the week ahead",
+    "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+    "date": "Sun, 20 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-    "why": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-    "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
+    "t": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+    "why": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+    "date": "Sat, 19 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Robinhood users trading with Grok AI can opt out of human controls",
-    "why": "Retail-focused brokerages are competing to make AI available to traders",
-    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Chart of the Week: Lacklustre market returns in a volatile year",
+    "why": "Stocks provided just a little more return than cash this year",
+    "url": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
+    "date": "Sat, 19 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "It is back to basics for investors",
-    "why": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
-    "url": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Germany’s Diehl family enters race for TK Elevator business",
+    "why": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
+    "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+    "date": "Sat, 19 Dec 2026"
    },
    {
     "src": "Financial Times",
     "r": "n",
-    "t": "Directors’ Deals: Metlen chair increases family stake",
-    "why": "Group works to offset the effect of fluctuating commodity prices",
-    "url": "https://www.ft.com/content/21252d5b-a72b-4a30-b0f7-ae389e4b05ae",
-    "date": "Fri, 18 Dec 2026"
+    "t": "Tidings from ‘A Christmas Carol’ for the IPO market",
+    "why": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+    "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+    "date": "Sat, 19 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
   {
-   "t": "Markets close out a roller-coaster week as chip stocks rebound",
-   "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html?.tsrc=rss",
+   "t": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
+   "date": "Sun, 20 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
-   "link": "https://finance.yahoo.com/m/3a79c399-b6ea-3dfa-97e5-aab0bafe9ede/what-to-expect-from-the-new.html?.tsrc=rss",
+   "t": "S&P 500 Could Rally 18% In 2027, Says Jay Woods — Why NKE, MRK, MCD And Other Dogs Of The Dow Could Lead The Comeback",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jay-woods-sp500-8600-2027-nke-mrk-mcd/cNdfU3gRad6?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
+   "date": "Mon, 21 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-notches-weekly-gains-214728532.html?.tsrc=rss",
+   "t": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
+   "date": "Mon, 21 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+   "t": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
+   "date": "Mon, 21 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "S&P 500 Posts Weekly Gain as Consumer Sentiment Improves",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-214000023.html?.tsrc=rss",
+   "t": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+   "link": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Fri, 18 Dec 2026",
+   "date": "Mon, 21 Dec 2026",
    "r": "n",
    "why": ""
   }
