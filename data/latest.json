@@ -1,7 +1,7 @@
 {
- "id": "2026-12-24-2010",
- "ts": "2026-12-24T20:10+01:00",
- "edition": "Soir",
+ "id": "2026-12-25-0044",
+ "ts": "2026-12-25T00:44+01:00",
+ "edition": "Matin",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 20h10 (Genève)",
+   "asof": "Mise à jour auto 00h44 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 20h10 (Genève)",
+   "asof": "Mise à jour auto 00h44 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 20h10 (Genève)",
+   "asof": "Mise à jour auto 00h44 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 20h10 (Genève)",
+   "asof": "Mise à jour auto 00h44 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 20h10 (Genève)",
+   "asof": "Mise à jour auto 00h44 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -465,7 +465,7 @@
     "flag": "🛢️",
     "name": "Brent",
     "value": "88,2 $",
-    "d": "−0,26 %",
+    "d": "0,00 %",
     "scope": "Prix du baril de pétrole de référence"
    }
   ],
@@ -493,7 +493,7 @@
      "name": "Or",
      "value": "≈ 3 647 $ / once",
      "sub": "contrat à terme",
-     "d": "+0,78 %",
+     "d": "0,00 %",
      "last": 3647
     }
    ],
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 48 376 $",
+     "value": "≈ 49 303 $",
      "sub": "",
-     "d": "+2,97 % (24 h)",
-     "last": 48376
+     "d": "+4,92 % (24 h)",
+     "last": 49303
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,800 $",
+     "value": "≈ 0,811 $",
      "sub": "",
-     "d": "+3,50 % (24 h)",
-     "last": 0.799734
+     "d": "+4,67 % (24 h)",
+     "last": 0.810742
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,30 +531,30 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0828",
-     "sub": "1 franc = 1,0828 euro",
-     "d": "+0,09 %",
-     "last": 1.0828
+     "value": "1,0822",
+     "sub": "1 franc = 1,0822 euro",
+     "d": "+0,04 %",
+     "last": 1.0822
     },
     {
      "id": "chfusd",
      "r": "g",
      "flag": "🇨🇭🇺🇸",
      "name": "CHF/USD",
-     "value": "1,1601",
-     "sub": "1 franc = 1,1601 dollar",
-     "d": "+0,34 %",
-     "last": 1.1601
+     "value": "1,1599",
+     "sub": "1 franc = 1,1599 dollar",
+     "d": "+0,32 %",
+     "last": 1.1599
     },
     {
      "id": "eurusd",
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0711",
-     "sub": "1 euro = 1,0711 dollar",
-     "d": "+0,29 %",
-     "last": 1.0711
+     "value": "1,0700",
+     "sub": "1 euro = 1,0700 dollar",
+     "d": "+0,19 %",
+     "last": 1.07
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 20h10 (Genève)",
+    "asof": "Mise à jour auto 00h44 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 20h10 (Genève)",
+    "asof": "Mise à jour auto 00h44 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 20h10 (Genève)",
+    "asof": "Mise à jour auto 00h44 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 20h10 (Genève)",
+    "asof": "Mise à jour auto 00h44 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1153,10 +1153,10 @@
       "yahoo": "ASML.AS",
       "last": 1271.8,
       "cur": "€",
-      "d": 0.76,
+      "d": 1.42,
       "fromHigh": -26.12,
       "scope": "Machines pour fabriquer les puces · 1re capitalisation d'Europe",
-      "w": -2.09,
+      "w": 3.74,
       "y": 41.47,
       "ytd": 28.95
      },
@@ -1185,10 +1185,10 @@
       "yahoo": "MC.PA",
       "last": 373.2,
       "cur": "€",
-      "d": 0.24,
+      "d": 1.55,
       "fromHigh": -42.77,
       "scope": "Luxe (Louis Vuitton, Dior, Moët)",
-      "w": 2.82,
+      "w": 4.33,
       "y": -40.96,
       "ytd": -41.85
      }
@@ -1236,8 +1236,24 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 20h10 (Genève)",
+  "asof": "Mise à jour auto 00h44 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "«Le verre coule dans nos veines.» Dans le nord-ouest de la France, la Maison Pochet produit les flacons de parfums iconiques",
+    "why": "Leader mondial du flaconnage de luxe, la verrerie de Pochet produit 70 à 80 tonnes de pièces par jour. Ce savoir-faire artisanal dure depuis 403 ans, résistant miraculeusement aux ",
+    "url": "https://www.letemps.ch/economie/le-verre-coule-dans-nos-veines-dans-le-nord-ouest-de-la-france-la-maison-pochet-produit-les-flacons-de-parfums-iconiques",
+    "date": "Thu, 24 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "«On ne peut pas accorder plus de valeur à un personnage fictif qu’à des personnes trans»: comment la transphobie de J. K. Rowling déchire les fans",
+    "why": "Depuis quelques années, la créatrice d&#39;«Harry Potter» mène une croisade de plus en plus virulente contre les personnes trans. A l’heure où la série tirée de la saga débarque su",
+    "url": "https://www.letemps.ch/culture/on-ne-peut-pas-accorder-plus-de-valeur-a-un-personnage-fictif-qu-a-des-personnes-trans-comment-la-transphobie-de-j-k-rowling-dechire-les-fans",
+    "date": "Thu, 24 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1260,22 +1276,6 @@
     "t": "L’étoile de Bethléem n’était probablement ni une étoile, ni une comète, ni un quelconque objet cosmique",
     "why": "Un physicien du Massachusetts Institute of Technology (MIT) a analysé quelque 529 millions de configurations orbitales pour tenter d’identifier l’étoile qui aurait, selon la Bible,",
     "url": "https://www.letemps.ch/sciences/l-etoile-de-bethleem-n-etait-probablement-ni-une-etoile-ni-une-comete-ni-un-quelconque-objet-cosmique",
-    "date": "Thu, 24 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Nouvelle traduction du chef-d’œuvre de Natalia Ginzburg, «Lexique familial», une plongée dans l’intimité d’une famille antifasciste italienne",
-    "why": "L’œuvre de Natalia Ginzburg (1916-1991) est redécouverte depuis une dizaine d’années en Europe et aux Etats-Unis. Voix forte de la littérature italienne de l’après-guerre, sa façon",
-    "url": "https://www.letemps.ch/culture/livres/nouvelle-traduction-du-chef-d-oeuvre-de-natalia-ginzburg-lexique-familial-une-plongee-dans-l-intimite-d-une-famille-antifasciste-italienne",
-    "date": "Thu, 24 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Expos, concerts, théâtre, cinéma: nos recommandations culturelles de la semaine",
-    "why": "Le festival Giga Rétro Electro à Delémont, «La Rétrospective du dessin de presse 2026» à Morges, «Humour, foire et beauté» à Val-d’Illiez (VS)… Tous les jeudis, découvrez votre age",
-    "url": "https://www.letemps.ch/culture/expos-concerts-theatre-cinema-nos-recommandations-culturelles-de-la-semaine",
     "date": "Thu, 24 Dec 2026"
    },
    {
@@ -1323,40 +1323,40 @@
  },
  "news": [
   {
-   "t": "With a year-end rally in sight, what's in store for markets this January?",
-   "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
+   "t": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 24 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
+   "t": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 24 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
+   "t": "BlackRock (BLK) Outperforms Broader Market: What You Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outperforms-broader-market-221503310.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 24 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
-   "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "t": "Garmin (GRMN) Laps the Stock Market: Here's Why",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/garmin-grmn-laps-stock-market-221503715.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 24 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "What Next For Coherent Stock After The Jump?",
-   "link": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24?.tsrc=rss",
+   "t": "Halliburton (HAL) Outperforms Broader Market: What You Need to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-outperforms-broader-market-221503105.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Thu, 24 Dec 2026",
    "r": "n",
