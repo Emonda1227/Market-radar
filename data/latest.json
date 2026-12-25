@@ -1,7 +1,7 @@
 {
- "id": "2026-12-25-1303",
- "ts": "2026-12-25T13:03+01:00",
- "edition": "Midi",
+ "id": "2026-12-25-1939",
+ "ts": "2026-12-25T19:39+01:00",
+ "edition": "Soir",
  "overall": "g",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 13h03 (Genève)",
+   "asof": "Mise à jour auto 19h39 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 13h03 (Genève)",
+   "asof": "Mise à jour auto 19h39 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 13h03 (Genève)",
+   "asof": "Mise à jour auto 19h39 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 13h03 (Genève)",
+   "asof": "Mise à jour auto 19h39 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 13h03 (Genève)",
+   "asof": "Mise à jour auto 19h39 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 50 328 $",
+     "value": "≈ 49 455 $",
      "sub": "",
-     "d": "+4,38 % (24 h)",
-     "last": 50328
+     "d": "+1,77 % (24 h)",
+     "last": 49455
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,830 $",
+     "value": "≈ 0,813 $",
      "sub": "",
-     "d": "+5,50 % (24 h)",
-     "last": 0.830406
+     "d": "+1,16 % (24 h)",
+     "last": 0.813402
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 13h03 (Genève)",
+    "asof": "Mise à jour auto 19h39 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 13h03 (Genève)",
+    "asof": "Mise à jour auto 19h39 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 13h03 (Genève)",
+    "asof": "Mise à jour auto 19h39 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 13h03 (Genève)",
+    "asof": "Mise à jour auto 19h39 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,46 +1236,54 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 13h03 (Genève)",
+  "asof": "Mise à jour auto 19h39 (Genève)",
   "items": [
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "En images – Noël aux quatre coins du monde",
-    "why": "Du CHUV à Lausanne à Jakarta, en Indonésie, les célébrations de Noël se déclinent au fil des cultures, entre traditions et messages de paix. Tour d’horizon en images",
-    "url": "https://www.letemps.ch/monde/en-images-noel-aux-quatre-coins-du-monde-1",
+    "t": "En Espagne, une greffe exceptionnelle entre deux bébés: «un geste d’amour extrême»",
+    "why": "En Espagne, l’hôpital universitaire de La Paz a réalisé une prouesse médicale en transplantant les poumons d’un nouveau-né, décédé à l’âge de 3 jours, sur un nourrisson de 6 mois. ",
+    "url": "https://www.letemps.ch/monde/en-espagne-une-greffe-exceptionnelle-entre-deux-bebes-un-geste-d-amour-extreme",
     "date": "Fri, 25 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Yotam Ottolenghi: «Mes enfants sont des miroirs du monde réel: ils m’aident à comprendre ce qui compte vraiment»",
-    "why": "Le chef anglo-israélien, figure majeure de la cuisine levantine, évoque sept étoiles qui balisent son parcours et sa vie d’aujourd’huiIl est l’homme qui a démocratisé le zaatar, le",
-    "url": "https://www.letemps.ch/gastronomie-vin/yotam-ottolenghi-mes-enfants-sont-des-miroirs-du-monde-reel-ils-m-aident-a-comprendre-ce-qui-compte-vraiment",
+    "t": "«Nous fuyons les conversations»: Chaque année, nous échangeons en moyenne 300 mots de moins par jour",
+    "why": "Nous utilisons de moins en moins de mots dans l’espace d’une journée, établit une longue recherche. Les conséquences de cette baisse des conversations sont nombreuses, mais pas irr",
+    "url": "https://www.letemps.ch/societe/nous-fuyons-les-conversations-chaque-annee-nous-echangeons-en-moyenne-300-mots-de-moins-par-jour",
     "date": "Fri, 25 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "En Champagne, les nouveaux artisans des vignes défient l'uniformité des grandes maisons au nom du vivant",
-    "why": "Ils rompent avec les traditions, fertilisent les sols avec des algues et privilégient le terroir plus que la marque. Visite chez des vignerons qui créent leurs champagnes à l’aide ",
-    "url": "https://www.letemps.ch/gastronomie-vin/en-champagne-les-nouveaux-artisans-des-vignes-defient-l-uniformite-des-grandes-maisons-au-nom-du-vivant",
+    "t": "Canicules, gelées, maladies: le champagne tente de s’adapter au climat",
+    "why": "Après avoir longtemps bénéficié du réchauffement climatique, le vignoble champenois voit se multiplier les aléas qui fragilisent ses récoltes. Vignerons et maisons cherchent à adap",
+    "url": "https://www.letemps.ch/monde/france/canicules-gelees-maladies-le-champagne-tente-de-s-adapter-au-climat",
     "date": "Fri, 25 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "«Aujourd’hui, le PLR est presque soviétique»: Jacques-André Haury tire sa révérence au Grand Conseil vaudois et n’épargne personne",
-    "why": "Le député vert’libéral, qui quittera le parlement vaudois en 2027 à 75 ans, dresse un bilan sans concession de cette législature. Il regrette le manque d’anticipation sur les finan",
-    "url": "https://www.letemps.ch/suisse/vaud/aujourd-hui-le-plr-est-presque-sovietique-jacques-andre-haury-tire-sa-reverence-au-grand-conseil-vaudois-et-n-epargne-personne",
+    "t": "Transports’45 ne peut pas faire l’impasse sur l’été 2026",
+    "why": "OPINION. L’été caniculaire 2026 et les tensions au Moyen-Orient ont rappelé l’urgence du report modal et notre vulnérabilité face au pétrole. Le projet Transports’45 de la Confédér",
+    "url": "https://www.letemps.ch/opinions/transports-45-ne-peut-pas-faire-l-impasse-sur-l-ete-2026",
     "date": "Fri, 25 Dec 2026"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "La Chine exhorte les Etats-Unis à cesser leurs menaces militaires contre Cuba et promet son soutien à La Havane",
-    "why": "Pékin réagit aux déclarations de Donald Trump, qui a évoqué une possible opération armée contre l’île caribéenne dans les prochaines semaines. Le blocus pétrolier américain paralys",
-    "url": "https://www.letemps.ch/monde/ameriques/la-chine-exhorte-les-etats-unis-a-cesser-leurs-menaces-militaires-contre-cuba-et-promet-son-soutien-a-la-havane",
+    "t": "Le pape Léon XIV prie pour les victimes civiles à Gaza, en Ukraine et au Soudan lors de sa bénédiction de Noël",
+    "why": "A l&#39;occasion de son traditionnel message depuis le Vatican, le chef spirituel des 1,4 milliard de catholiques a dénoncé les «ténèbres de l&#39;humanité» et l&#39;insuffisance d",
+    "url": "https://www.letemps.ch/monde/le-pape-leon-xiv-prie-pour-les-victimes-civiles-a-gaza-en-ukraine-et-au-soudan-lors-de-sa-benediction-de-noel",
+    "date": "Fri, 25 Dec 2026"
+   },
+   {
+    "src": "Financial Times",
+    "r": "n",
+    "t": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+    "why": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
     "date": "Fri, 25 Dec 2026"
    },
    {
@@ -1309,56 +1317,48 @@
     "why": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
     "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
     "date": "Thu, 24 Dec 2026"
-   },
-   {
-    "src": "Financial Times",
-    "r": "n",
-    "t": "Carlsberg and Pernod chase growth in India with stock market listings",
-    "why": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
-    "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-    "date": "Thu, 24 Dec 2026"
    }
   ],
   "note": "Le Temps donne l'angle suisse et romand (place financière, banques, Genève). Le Financial Times couvre les marchés mondiaux en profondeur. Les titres sont repris avec un lien vers l'article ; la lecture complète peut nécessiter un abonnement."
  },
  "news": [
   {
-   "t": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns",
-   "link": "https://beincrypto.com/sp-500-march-low-retest-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "t": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
+   "link": "https://www.fool.com/investing/2026/12/25/did-the-santa-rally-come-early-the-s-and-p-500-is-up-6-6-since-dec-15/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-warned-034722439.html?.tsrc=rss",
+   "t": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
-   "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss",
+   "t": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
-   "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+   "t": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
+   "t": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
    "src": "Yahoo Finance",
-   "date": "Thu, 24 Dec 2026",
+   "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   }
