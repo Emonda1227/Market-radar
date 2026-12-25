@@ -1,7 +1,7 @@
 {
- "id": "2026-12-25-1939",
- "ts": "2026-12-25T19:39+01:00",
- "edition": "Soir",
+ "id": "2026-12-26-0023",
+ "ts": "2026-12-26T00:23+01:00",
+ "edition": "Matin",
  "overall": "g",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 19h39 (Genève)",
+   "asof": "Mise à jour auto 00h23 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 19h39 (Genève)",
+   "asof": "Mise à jour auto 00h23 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 19h39 (Genève)",
+   "asof": "Mise à jour auto 00h23 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 19h39 (Genève)",
+   "asof": "Mise à jour auto 00h23 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 19h39 (Genève)",
+   "asof": "Mise à jour auto 00h23 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 49 455 $",
+     "value": "≈ 49 911 $",
      "sub": "",
-     "d": "+1,77 % (24 h)",
-     "last": 49455
+     "d": "+1,62 % (24 h)",
+     "last": 49911
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,813 $",
+     "value": "≈ 0,818 $",
      "sub": "",
-     "d": "+1,16 % (24 h)",
-     "last": 0.813402
+     "d": "+1,00 % (24 h)",
+     "last": 0.818289
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -531,10 +531,10 @@
      "r": "g",
      "flag": "🇨🇭🇪🇺",
      "name": "CHF/EUR",
-     "value": "1,0831",
-     "sub": "1 franc = 1,0831 euro",
-     "d": "+0,08 %",
-     "last": 1.0831
+     "value": "1,0839",
+     "sub": "1 franc = 1,0839 euro",
+     "d": "+0,16 %",
+     "last": 1.0839
     },
     {
      "id": "chfusd",
@@ -551,10 +551,10 @@
      "r": "g",
      "flag": "🇪🇺🇺🇸",
      "name": "EUR/USD",
-     "value": "1,0716",
-     "sub": "1 euro = 1,0716 dollar",
-     "d": "+0,15 %",
-     "last": 1.0716
+     "value": "1,0704",
+     "sub": "1 euro = 1,0704 dollar",
+     "d": "+0,04 %",
+     "last": 1.0704
     }
    ],
    "note": "Valeurs du franc d'hier matin (pas de cours récent fiable trouvé). Le dollar est au plus haut depuis 19 mois après le compte rendu de la Fed."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 19h39 (Genève)",
+    "asof": "Mise à jour auto 00h23 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 19h39 (Genève)",
+    "asof": "Mise à jour auto 00h23 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 19h39 (Genève)",
+    "asof": "Mise à jour auto 00h23 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 19h39 (Genève)",
+    "asof": "Mise à jour auto 00h23 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,8 +1236,32 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 19h39 (Genève)",
+  "asof": "Mise à jour auto 00h23 (Genève)",
   "items": [
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "En RDC, les pluies diluviennes qui ont frappé la capitale ont fait au moins 115 morts",
+    "why": "Au moins 115 personnes sont mortes et 12 sont portées disparues après les pluies diluviennes qui ont touché Kinshasa à la veille de Noël. Des torrents d’eau ont englouti véhicules ",
+    "url": "https://www.letemps.ch/monde/afrique/en-rdc-les-pluies-diluviennes-qui-ont-frappe-la-capitale-ont-fait-au-moins-115-morts",
+    "date": "Fri, 25 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "«Comment te dire adieu?»: la question de l’année 2026 des athlètes à la retraite",
+    "why": "De nombreux athlètes ont mis fin à leur carrière durant l’année, pour des raisons variées et par des moyens divers. Puisqu’il y en a eu pour tous les goûts, sur tous les tons, nous",
+    "url": "https://www.letemps.ch/sport/comment-te-dire-adieu-la-question-de-l-annee-2026-des-athletes-a-la-retraite",
+    "date": "Fri, 25 Dec 2026"
+   },
+   {
+    "src": "Le Temps",
+    "r": "n",
+    "t": "En Chypre du Nord, les partis pro-réunification s’accordent pour former un gouvernement",
+    "why": "Les partis pro-réunification en République turque de Chypre du Nord se sont accordés pour former un nouveau gouvernement, a déclaré la future première ministre vendredi. Ce qui rav",
+    "url": "https://www.letemps.ch/monde/en-chypre-du-nord-les-partis-pro-reunification-s-accordent-pour-former-un-gouvernement",
+    "date": "Fri, 25 Dec 2026"
+   },
    {
     "src": "Le Temps",
     "r": "n",
@@ -1252,30 +1276,6 @@
     "t": "«Nous fuyons les conversations»: Chaque année, nous échangeons en moyenne 300 mots de moins par jour",
     "why": "Nous utilisons de moins en moins de mots dans l’espace d’une journée, établit une longue recherche. Les conséquences de cette baisse des conversations sont nombreuses, mais pas irr",
     "url": "https://www.letemps.ch/societe/nous-fuyons-les-conversations-chaque-annee-nous-echangeons-en-moyenne-300-mots-de-moins-par-jour",
-    "date": "Fri, 25 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Canicules, gelées, maladies: le champagne tente de s’adapter au climat",
-    "why": "Après avoir longtemps bénéficié du réchauffement climatique, le vignoble champenois voit se multiplier les aléas qui fragilisent ses récoltes. Vignerons et maisons cherchent à adap",
-    "url": "https://www.letemps.ch/monde/france/canicules-gelees-maladies-le-champagne-tente-de-s-adapter-au-climat",
-    "date": "Fri, 25 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Transports’45 ne peut pas faire l’impasse sur l’été 2026",
-    "why": "OPINION. L’été caniculaire 2026 et les tensions au Moyen-Orient ont rappelé l’urgence du report modal et notre vulnérabilité face au pétrole. Le projet Transports’45 de la Confédér",
-    "url": "https://www.letemps.ch/opinions/transports-45-ne-peut-pas-faire-l-impasse-sur-l-ete-2026",
-    "date": "Fri, 25 Dec 2026"
-   },
-   {
-    "src": "Le Temps",
-    "r": "n",
-    "t": "Le pape Léon XIV prie pour les victimes civiles à Gaza, en Ukraine et au Soudan lors de sa bénédiction de Noël",
-    "why": "A l&#39;occasion de son traditionnel message depuis le Vatican, le chef spirituel des 1,4 milliard de catholiques a dénoncé les «ténèbres de l&#39;humanité» et l&#39;insuffisance d",
-    "url": "https://www.letemps.ch/monde/le-pape-leon-xiv-prie-pour-les-victimes-civiles-a-gaza-en-ukraine-et-au-soudan-lors-de-sa-benediction-de-noel",
     "date": "Fri, 25 Dec 2026"
    },
    {
@@ -1323,40 +1323,40 @@
  },
  "news": [
   {
-   "t": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15.",
-   "link": "https://www.fool.com/investing/2026/12/25/did-the-santa-rally-come-early-the-s-and-p-500-is-up-6-6-since-dec-15/?.tsrc=rss",
+   "t": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+   "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
+   "t": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+   "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
+   "t": "Why Cleveland-Cliffs Stock Surged This Week",
+   "link": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
+   "t": "5 Stocks That Historically Rally After Christmas",
+   "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
+   "t": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 25 Dec 2026",
    "r": "n",
