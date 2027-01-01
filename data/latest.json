@@ -1,7 +1,7 @@
 {
- "id": "2027-01-01-1431",
- "ts": "2027-01-01T14:31+01:00",
- "edition": "Midi",
+ "id": "2027-01-01-2158",
+ "ts": "2027-01-01T21:58+01:00",
+ "edition": "Soir",
  "overall": "o",
  "headline": "Anthropic s'envole pour ses débuts en bourse (ouverture à 111,50 $, +34 %), mais Wall Street se retourne : le Dow perd environ 1,7 %, le S&P 500 et le Nasdaq environ 1,4 %. L'Europe a fini quasi stable.",
  "bref": [
@@ -35,7 +35,7 @@
   {
    "id": "europe",
    "title": "Europe",
-   "asof": "Mise à jour auto 14h31 (Genève)",
+   "asof": "Mise à jour auto 21h58 (Genève)",
    "note": "L'Europe a perdu son élan du matin et finit quasi stable. La tech a profité d'Anthropic, mais la santé et les services publics ont pesé. Milan surperforme ; la Suisse recule, freinée par Novartis. Pas de signal de stress en Europe.",
    "rows": [
     {
@@ -160,7 +160,7 @@
   {
    "id": "usa",
    "title": "États-Unis",
-   "asof": "Mise à jour auto 14h31 (Genève)",
+   "asof": "Mise à jour auto 21h58 (Genève)",
    "note": "Retournement brutal : après une ouverture en hausse de plus de 1 %, les indices ont plongé dès la première cotation d'Anthropic. Le Dow est le plus touché (valeurs cycliques, santé, Walmart). Les trois grands indices américains perdent désormais plus de 3 % sur le mois.",
    "rows": [
     {
@@ -233,7 +233,7 @@
   {
    "id": "asie",
    "title": "Asie",
-   "asof": "Mise à jour auto 14h31 (Genève)",
+   "asof": "Mise à jour auto 21h58 (Genève)",
    "note": "L'Asie a fini en baisse : Hong Kong recule d'environ 1,5 % (tensions technologiques avec les États-Unis), Tokyo est quasi stable. La hausse des futures américains n'a pas suffi à faire rebondir la région.",
    "rows": [
     {
@@ -306,7 +306,7 @@
   {
    "id": "monde",
    "title": "Indices mondiaux",
-   "asof": "Mise à jour auto 14h31 (Genève)",
+   "asof": "Mise à jour auto 21h58 (Genève)",
    "note": "Valeurs non publiées en accès libre. L'indice mondial MSCI ACWI a baissé six jours d'affilée et se dirigeait vers son plus bas depuis avril : la baisse est mondiale, pas seulement européenne.",
    "rows": [
     {
@@ -366,7 +366,7 @@
   {
    "id": "autres",
    "title": "Au-delà des actions",
-   "asof": "Mise à jour auto 14h31 (Genève)",
+   "asof": "Mise à jour auto 21h58 (Genève)",
    "note": "Pas de valeur publique ce matin. Indications indirectes : le taux US à 10 ans a légèrement reculé (les obligations ont un peu monté) et le pétrole baisse, ce qui pèse sur les matières premières.",
    "rows": [
     {
@@ -506,20 +506,20 @@
      "r": "g",
      "flag": "₿",
      "name": "Bitcoin",
-     "value": "≈ 49 461 $",
+     "value": "≈ 48 765 $",
      "sub": "",
-     "d": "−2,70 % (24 h)",
-     "last": 49461
+     "d": "−0,87 % (24 h)",
+     "last": 48765
     },
     {
      "id": "xrp",
      "r": "g",
      "flag": "✕",
      "name": "XRP",
-     "value": "≈ 0,751 $",
+     "value": "≈ 0,746 $",
      "sub": "",
-     "d": "−0,84 % (24 h)",
-     "last": 0.750947
+     "d": "+0,91 % (24 h)",
+     "last": 0.746051
     }
    ],
    "note": "Le Bitcoin reste sous 63 500 $, au plus bas depuis environ trois mois, freiné par la Fed et par les retraits des fonds Bitcoin américains. Mouvement du jour dans les seuils verts."
@@ -856,7 +856,7 @@
    {
     "id": "us_tech",
     "title": "Géants de la tech américaine",
-    "asof": "Mise à jour auto 14h31 (Genève)",
+    "asof": "Mise à jour auto 21h58 (Genève)",
     "full": true,
     "note": "Le cours est la dernière clôture connue ; la variation du jour est celle de la séance du 19/11 quand elle était disponible (vers 17h). Sur une semaine, Nvidia chute de 13 % alors qu'Apple et Amazon restent stables ; sur un an, Apple (+32 %) et Amazon (+20 %) dominent, Nvidia et Tesla reculent. La ligne « Perspective » résume la tendance à court terme d'après l'actualité, ce n'est pas une recommandation.",
     "rows": [
@@ -1025,7 +1025,7 @@
    {
     "id": "ia_new",
     "title": "Nouvelles cotations IA",
-    "asof": "Mise à jour auto 14h31 (Genève)",
+    "asof": "Mise à jour auto 21h58 (Genève)",
     "note": "Pas encore d'historique sur 1 semaine ni 1 an : l'action cote depuis aujourd'hui. Elle a ouvert à 111,50 $ puis s'est stabilisée vers 96 $, encore environ 16 % au-dessus du prix d'introduction.",
     "rows": [
      {
@@ -1053,7 +1053,7 @@
    {
     "id": "suisse",
     "title": "Géants suisses",
-    "asof": "Mise à jour auto 14h31 (Genève)",
+    "asof": "Mise à jour auto 21h58 (Genève)",
     "note": "La Bourse suisse recule légèrement (SMI ≈ −0,4 %), freinée par la pharma : Novartis perd environ 2,6 % malgré la confirmation de ses objectifs de croissance, Nestlé environ 1,4 %. ABB monte. Ces valeurs défensives avaient porté le SMI à un record au-dessus de 15 000 points la semaine dernière. Évolutions sur 1 semaine et 1 an pas encore disponibles pour les valeurs suisses ; la version GitHub les calculera automatiquement.",
     "rows": [
      {
@@ -1141,7 +1141,7 @@
    {
     "id": "europe",
     "title": "Géants européens",
-    "asof": "Mise à jour auto 14h31 (Genève)",
+    "asof": "Mise à jour auto 21h58 (Genève)",
     "note": "Pas de cours fiable trouvé aujourd'hui pour ces valeurs. ASML, la plus grosse capitalisation d'Europe, est en correction (plus de 10 % sous son récent plus haut) avec les doutes sur l'IA. La version GitHub du Radar remplira ces lignes automatiquement.",
     "rows": [
      {
@@ -1236,46 +1236,46 @@
   ]
  },
  "press": {
-  "asof": "Mise à jour auto 14h31 (Genève)",
+  "asof": "Mise à jour auto 21h58 (Genève)",
   "items": [
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "La guerre Russie-Ukraine de 2026 à 2027: une année d’escalade, et les limites d’une paix imposée par la force",
-    "why": "OPINION. La guerre entrera dans sa 6e année en février. Le conflit gagne toujours en intensité et s’étend géographiquement; le nombre de victimes est en nette hausse et les deux ca",
-    "url": "https://www.letemps.ch/opinions/la-guerre-russie-ukraine-de-2026-a-2027-une-annee-d-escalade-et-les-limites-d-une-paix-imposee-par-la-force",
+    "t": "En France, la Saint-Sylvestre moins agitée que l’année dernière, mais l’usage de mortiers d’artifice explose",
+    "why": "Le ministère de l’Intérieur recense 821 véhicules incendiés, contre 1173 l’an passé. Mais les autorités déplorent plus de 1100 tirs de mortiers, malgré la saisie de 43 000 engins e",
+    "url": "https://www.letemps.ch/monde/france/en-france-la-saint-sylvestre-moins-agitee-que-l-annee-derniere-mais-l-usage-de-mortiers-d-artifice-explose",
     "date": "Fri, 01 Jan 2027"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "«Un changement oui, mais la guerre non»: à Cuba, après le bombardement américain, la population vit un réveillon tourmenté",
-    "why": "Entre pénuries aggravées, coupures d’électricité et crainte de nouvelles frappes, les Cubains ont passé le Nouvel An terrés chez eux. La frappe du 27 décembre sur le port de La Hav",
-    "url": "https://www.letemps.ch/monde/ameriques/un-changement-oui-mais-la-guerre-non-a-cuba-apres-le-bombardement-americain-la-population-vit-un-reveillon-tourmente",
+    "t": "Louie Pérez, cofondateur de Los Lobos et batteur du tube «La Bamba», est mort à 73 ans",
+    "why": "Le musicien américain, compositeur et batteur du groupe de Los Angeles, est décédé jeudi. Avec Los Lobos, il a exploré l’identité mexicaine-américaine à travers un mélange de rock,",
+    "url": "https://www.letemps.ch/culture/musiques/louie-perez-cofondateur-de-los-lobos-et-batteur-du-tube-la-bamba-est-mort-a-73-ans",
     "date": "Fri, 01 Jan 2027"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Avant de frapper la Suisse, la tempête Eric balaie la France",
-    "why": "Les rafales atteignent jusqu’à 130 km/h sur les côtes de l’ouest de la France. La vigilance orange pour de forts vents a été décrétée notamment pour les départements de l&#39;Ain, ",
-    "url": "https://www.letemps.ch/monde/france/avant-de-frapper-la-suisse-la-tempete-eric-balaie-la-france",
+    "t": "«Quiztopia: le Quiz du peuple», une singulière dystopie japonaise en série sur Netflix",
+    "why": "Des citoyens jouent leur destin dans un jeu TV: rappelant mais aussi se distanciant de récentes références telles que «Squid Game», la grosse sortie japonaise du moment de Netflix ",
+    "url": "https://www.letemps.ch/culture/ecrans/quiztopia-le-quiz-du-peuple-une-singuliere-dystopie-japonaise-en-serie",
     "date": "Fri, 01 Jan 2027"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Vallée de la mort de l’IA: il ne suffit pas de trouver, il faut ensuite développer, et la Suisse doit aller plus vite!",
-    "why": "OPINION. Au WEF, au futur sommet de Genève, la Suisse qui innove joue son rôle dans le débat sur la place de l’IA dans nos sociétés; tout en conservant ses circuits de confiance, e",
-    "url": "https://www.letemps.ch/opinions/vallee-de-la-mort-de-l-ia-il-ne-suffit-pas-de-trouver-il-faut-ensuite-developper-et-la-suisse-doit-aller-plus-vite",
+    "t": "A l’occasion des 50 ans de ses «Happy Diamonds», Chopard fête ses noces d’or avec la joaillerie",
+    "why": "Avec ses diamants se déplaçant librement, la collection «Happy Diamonds» est l’un des best-sellers de Chopard. Mais plus qu’un succès commercial, cette ligne qui fête cette année s",
+    "url": "https://www.letemps.ch/economie/horlogerie-joaillerie/a-l-occasion-des-50-ans-de-ses-happy-diamonds-chopard-fete-ses-noces-d-or-avec-la-joaillerie",
     "date": "Fri, 01 Jan 2027"
    },
    {
     "src": "Le Temps",
     "r": "n",
-    "t": "Handicap: quand l’accessibilité en Suisse a un train de retard",
-    "why": "HEIDI.NEWS – Dans les trains suisses, une place pour personnes en fauteuil ne garantit pas encore qu’elles puissent monter dans le wagon. Cela compte, car 20% de la population vit ",
-    "url": "https://www.letemps.ch/heidi/handicap-quand-l-accessibilite-en-suisse-a-un-train-de-retard",
+    "t": "En Suisse comme chez nos voisins, les feux d’artifice ont fait des ravages pour le Nouvel An",
+    "why": "Le tir de feux d’artifice, engins pyrotechniques et autres pétards ont fait de nombreux blessés. En novembre dernier, les Suisses ont voté pour une interdiction, les Pays-Bas la pr",
+    "url": "https://www.letemps.ch/suisse/en-suisse-comme-chez-nos-voisins-les-feux-d-artifice-ont-fait-des-ravages-pour-le-nouvel-an",
     "date": "Fri, 01 Jan 2027"
    },
    {
@@ -1323,40 +1323,40 @@
  },
  "news": [
   {
-   "t": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-   "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+   "t": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+   "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 01 Jan 2027",
    "r": "n",
    "why": ""
   },
   {
-   "t": "Breakfast News: The 2026 Stock Market in 9 Charts",
-   "link": "https://www.fool.com/investing/breakfast-news/2027/01/01/breakfast-news/?.tsrc=rss",
+   "t": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+   "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 01 Jan 2027",
    "r": "n",
    "why": ""
   },
   {
-   "t": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
-   "link": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
+   "t": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+   "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 01 Jan 2027",
    "r": "n",
    "why": ""
   },
   {
-   "t": "How Much Further Could Take-Two Stock Fall?",
-   "link": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+   "t": "How Much Risk is AI Market Concentration Posing?",
+   "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 01 Jan 2027",
    "r": "n",
    "why": ""
   },
   {
-   "t": "10 Potential Short-Selling Opportunities for 2027",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/10-potential-short-selling-opportunities-101844929.html?.tsrc=rss",
+   "t": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
    "src": "Yahoo Finance",
    "date": "Fri, 01 Jan 2027",
    "r": "n",
